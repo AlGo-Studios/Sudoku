@@ -171,10 +171,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_9
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -247,10 +243,6 @@ PrefabInstance:
     - target: {fileID: 2959458134443663000, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
       propertyPath: m_Name
       value: Cell_8
-      objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -325,10 +317,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_3
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -401,10 +389,6 @@ PrefabInstance:
     - target: {fileID: 2959458134443663000, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
       propertyPath: m_Name
       value: Cell_6
-      objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -479,10 +463,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_5
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -555,10 +535,6 @@ PrefabInstance:
     - target: {fileID: 2959458134443663000, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
       propertyPath: m_Name
       value: Cell_4
-      objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -633,10 +609,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_7
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -710,9 +682,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_1
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
+    - target: {fileID: 5086220142741805635, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
+      propertyPath: m_fontSize
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5086220142741805635, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -787,9 +763,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Cell_2
       objectReference: {fileID: 0}
-    - target: {fileID: 3343936679244760250, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
-      propertyPath: m_SortingOrder
-      value: 0
+    - target: {fileID: 5086220142741805635, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
+      propertyPath: m_fontSize
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 5086220142741805635, guid: 8de7f75fdc8364e46a184cb944c01e19, type: 3}
+      propertyPath: m_fontSizeBase
+      value: 50
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

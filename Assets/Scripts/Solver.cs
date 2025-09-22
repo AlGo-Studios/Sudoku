@@ -33,7 +33,7 @@ public class Solver
         // Hücre boş değilse -> Sonraki hücreye geçiyoruz
         if (puzzle[row, col] != 0)
         {
-            return BackTrack(puzzle, row, col + 1);
+            return BackTrack(puzzle, row, col+1);
         }
 
         // Bu hücreye 1–9 arasındaki sayıları dene
@@ -46,7 +46,7 @@ public class Solver
                 {
                     return true;
                 }
-                puzzle[row, col + 1] = 0; // Olmazsa geri al
+                puzzle[row, col] = 0; // Olmazsa geri al
             }
         }
 
