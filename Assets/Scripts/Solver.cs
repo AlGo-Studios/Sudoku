@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System;
 
 public class Solver
@@ -145,3 +146,4 @@ public class Solver
         return true;
     }
 }
+# endif

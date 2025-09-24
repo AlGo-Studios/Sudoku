@@ -1,281 +1,96 @@
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
+using TMPro;
 
+[ExecuteAlways]
 public class Cell : MonoBehaviour
 {
-    [Header("İnformation")]
-    [HideInInspector] public int value;    // Hücredeki sayı
-    [HideInInspector] public int row;      // Satır indexi
-    [HideInInspector] public int col;      // Sütun indexi
-    [HideInInspector] public bool isLocked;
-    [HideInInspector] public bool isIncorrect;
-
-    [Header("Components")]
-    [SerializeField] private SpriteRenderer bgSprite;
+    [Header("Refs")]
+    [SerializeField] private Image bgImage;                // UI Image kullananlar için
+    [SerializeField] private SpriteRenderer bgSprite;      // 2D Sprite kullananlar için
     [SerializeField] private TMP_Text valueText;
+    [SerializeField] private RectTransform notesPanel;
+    [SerializeField] private TMP_Text[] noteTexts = new TMP_Text[9];
 
-    // ---------- NOT PANELİ ----------
-    [Header("Notes (Mini 3×3)")]
-    [SerializeField] private RectTransform notesPanel;               // Top-left mini panel
-    [SerializeField] private TMP_Text[] noteTexts = new TMP_Text[9]; // Note1..Note9
-    [SerializeField] private Color noteOnColor    = new Color(0.07f, 0.11f, 0.07f); // siyah
-    [SerializeField] private Color noteMaybeColor = new Color(0.42f, 0.45f, 0.50f); // gri
-    [SerializeField] private Color noteOffColor   = new Color(0.90f, 0.20f, 0.20f); // kırmızı
-    public HashSet<int> notes = new HashSet<int>();                  // kullanıcının koyduğu notlar
+    [Header("Visual Settings")]
+    [SerializeField] private Color colNormalBG = new Color(1,1,1,1);
+    [SerializeField] private Color colNormalText = new Color(0.1f,0.1f,0.1f,1);
+    [SerializeField] private Color colHighlightBG = new Color(0.85f,0.92f,1f,1);
+    [SerializeField] private Color colSelectBG = new Color(0.65f,0.85f,1f,1);
+    [SerializeField] private Color colLockedText = new Color(0.05f,0.05f,0.05f,1);
+    [SerializeField] private Color colUserText = new Color(0.12f,0.12f,0.12f,1);
+    [SerializeField] private Color colIncorrectText = new Color(0.9f,0.1f,0.1f,1);
+    [SerializeField, Range(8,60)]  private int valueFontSize = 36;
+    [SerializeField, Range(6,30)]  private int noteFontSize = 14;
+    [SerializeField, Range(36,120)] private float notesPanelPixels = 64;
 
-    [Header("Fonts & Layout")]
-    [SerializeField] private float valueFontSize = 32f;  // büyük sayı
-    [SerializeField] private float noteFontSize  = 12f;  // mini not
-    [SerializeField] private float notesPanelPixels = 42f; // panel kutu boyutu (istersen kullan)
+    [Header("State (read)")]
+    public int row;
+    public int col;
+    public int value { get; private set; } = 0;   // 0 = boş
+    public bool isLocked { get; private set; } = false;
+    public bool isIncorrect { get; set; } = false;
 
-    [Header("Start")]
-    [SerializeField] private Color startUnlockedCellColor;
-    [SerializeField] private Color startUnlockedTextColor;
-    [SerializeField] private Color startLockedCellColor;
-    [SerializeField] private Color startLockedTextColor;
+    // Notes
+    private readonly HashSet<int> notes = new HashSet<int>(); // 1..9
+    private bool _showAllCandidates = false;
+    private HashSet<int> _lastAllowed = null;
 
-    [Header("Highlighted")]
-    [SerializeField] private Color highlightLockedCellColor;
-    [SerializeField] private Color highlightLockedTextColor;
-    [SerializeField] private Color highlightUnlockedCellColor;
-    [SerializeField] private Color highlightUnlockedTextColor;
-    [SerializeField] private Color highlightWrongCellColor;
-    [SerializeField] private Color highlightWrongTextColor;
-
-    [Header("Selected")]
-    [SerializeField] private Color selectedCellColor;
-    [SerializeField] private Color selectedTextColor;
-    [SerializeField] private Color selectedWrongCellColor;
-    [SerializeField] private Color selectedWrongTextColor;
-
-    [Header("Reset")]
-    [SerializeField] private Color resetCellColor;
-    [SerializeField] private Color resetTextColor;
-    [SerializeField] private Color resetWrongCellColor;
-    [SerializeField] private Color resetWrongTextColor;
-
-    // --- İç durum ---
+    // Selection/digit highlight helpers
     private bool _isSelected = false;
-    private bool _digitHighlightActive = false;
-    private Color _savedBgColor, _savedTextColor;
+    private bool _digitDimOn = false;
+    private Color _savedBG;
+    private Color _savedText;
 
-    // NOTE görünürlüğü için
-    private bool showAllCandidates = false;        // GameManager → Note butonu ON ise true
-    private HashSet<int> _lastAllowed;             // son allowed seti (görseli tazelemek için)
+    // ---------- Init & Layout ----------
 
-    [SerializeField] private bool overrideTextSizes = false;
-
-    // ======================== NOTES API ========================
-    public void ToggleNote(int n)
+    public void Init(int initialValue)
     {
-        if (isLocked || value != 0 || n < 1 || n > 9) return;
-        if (notes.Contains(n)) notes.Remove(n);
-        else notes.Add(n);
-    }
-
-    public void RemoveNote(int n)
-    {
-        if (notes.Remove(n)) RefreshNotesVisual(null);
-    }
-
-    public void ClearNotes()
-    {
+        value = Mathf.Clamp(initialValue, 0, 9);
+        isLocked = value != 0;
         notes.Clear();
-        RefreshNotesVisual(null);
-    }
-
-    /// GameManager'dan çağrılır: Not modu AÇIK/KAPALI iken görünürlük biçimi
-    public void SetShowAllCandidates(bool on)
-    {
-        showAllCandidates = on;
-        UpdateNotesPanelActive();
-        RefreshNotesVisual(_lastAllowed);
-    }
-
-    /// (Eski arayüzü korumak için) Paneli elle aç/kapatmak istersen
-    public void SetNotesPanelActive(bool active)
-    {
-        if (notesPanel) notesPanel.gameObject.SetActive(active && value == 0);
-    }
-    // ===========================================================
-
-    public void Init(int rate)
-    {
+        _isSelected = false;
         isIncorrect = false;
-        value = rate;
-        _digitHighlightActive = false;
 
-        // Büyük sayı fontu garanti
+        CacheCurrentColors();
+        ApplyNotesLayout();
+        ApplyRaycastAndSizing(); // ✨ yazılar tıklamayı engellemesin, autosize kapalı
+
+        RedrawValueOnly();
+        RefreshNotesVisual(null);
+        ResetVisual();
+    }
+
+    private void CacheCurrentColors()
+    {
+        _savedBG = GetBGColor();
+        _savedText = valueText ? valueText.color : Color.black;
+    }
+
+    private void ApplyRaycastAndSizing()
+    {
         if (valueText)
         {
-            valueText.enableAutoSizing = false;
+            valueText.enableAutoSizing = false;   // ✨
             valueText.fontSize = valueFontSize;
+            valueText.alignment = TextAlignmentOptions.Center;
+            valueText.raycastTarget = false;      // ✨
         }
 
-        if (rate == 0)
+        if (noteTexts != null)
         {
-            isLocked = false;
-            bgSprite.color = startUnlockedCellColor;
-            valueText.color = startUnlockedTextColor;
-            valueText.text = "";
-        }
-        else
-        {
-            isLocked = true;
-            bgSprite.color = startLockedCellColor;
-            valueText.color = startLockedTextColor;
-            valueText.text = value.ToString();
-            notes.Clear();
-        }
-
-        ApplyNotesLayout();       // küçük font + sol-üst konum
-        UpdateNotesPanelActive(); // sadece gerektiğinde görünür
-        RefreshNotesVisual(null);
-    }
-
-    public void Highlight()
-    {
-        if (isLocked)
-        {
-            bgSprite.color = highlightLockedCellColor;
-            valueText.color = highlightLockedTextColor;
-        }
-        else
-        {
-            if (isIncorrect)
+            foreach (var t in noteTexts)
             {
-                bgSprite.color = highlightWrongCellColor;
-                valueText.color = highlightWrongTextColor;
-            }
-            else
-            {
-                bgSprite.color = highlightUnlockedCellColor;
-                valueText.color = highlightUnlockedTextColor;
+                if (!t) continue;
+                t.enableAutoSizing = false;       // ✨
+                t.fontSize = noteFontSize;
+                t.alignment = TextAlignmentOptions.Center;
+                t.raycastTarget = false;          // ✨
             }
         }
-        UpdateNotesPanelActive();
     }
 
-    public void Select()
-    {
-        _isSelected = true;
-        if (isIncorrect)
-        {
-            bgSprite.color = selectedWrongCellColor;
-            valueText.color = selectedWrongTextColor;
-        }
-        else
-        {
-            bgSprite.color = selectedCellColor;
-            valueText.color = selectedTextColor;
-        }
-        UpdateNotesPanelActive();
-    }
-
-    public void Reset()
-    {
-        _isSelected = false;
-
-        if (isLocked)
-        {
-            bgSprite.color = startLockedCellColor;
-            valueText.color = startLockedTextColor;
-        }
-        else
-        {
-            if (isIncorrect)
-            {
-                bgSprite.color = resetWrongCellColor;
-                valueText.color = resetWrongTextColor;
-            }
-            else
-            {
-                bgSprite.color = resetCellColor;
-                valueText.color = resetTextColor;
-            }
-        }
-
-        if (_digitHighlightActive) _digitHighlightActive = false;
-        UpdateNotesPanelActive();
-        RefreshNotesVisual(null);
-    }
-
-    public void UpdateValue(int rate)
-    {
-        value = rate;
-        valueText.text = value == 0 ? "" : value.ToString();
-
-        if (value != 0) { notes.Clear(); }
-        UpdateNotesPanelActive();
-        RefreshNotesVisual(null);
-    }
-
-    public void UpdateWin()
-    {
-        bgSprite.color = startLockedCellColor;
-        valueText.color = startLockedTextColor;
-        if (notesPanel) notesPanel.gameObject.SetActive(false);
-    }
-
-    public int GetValue() => value;
-
-    public void SetDigitHighlight(bool on, bool match, float dimAlpha)
-    {
-        if (!on)
-        {
-            if (_digitHighlightActive)
-            {
-                SetColors(_savedBgColor, _savedTextColor);
-                _digitHighlightActive = false;
-            }
-            return;
-        }
-
-        if (_digitHighlightActive)
-        {
-            SetColors(_savedBgColor, _savedTextColor);
-            _digitHighlightActive = false;
-        }
-
-        _savedBgColor = bgSprite.color;
-        _savedTextColor = valueText.color;
-
-        if (match)
-        {
-            if (isLocked) SetColors(highlightLockedCellColor, highlightLockedTextColor);
-            else if (isIncorrect) SetColors(highlightWrongCellColor, highlightWrongTextColor);
-            else SetColors(highlightUnlockedCellColor, highlightUnlockedTextColor);
-        }
-        else
-        {
-            var bg = _savedBgColor; bg.a = Mathf.Clamp01(dimAlpha);
-            var tx = _savedTextColor; tx.a = Mathf.Clamp01(dimAlpha);
-            SetColors(bg, tx);
-        }
-
-        _digitHighlightActive = true;
-    }
-
-    // ---------- Yardımcılar ----------
-    private void SetColors(Color bg, Color tx)
-    {
-        bgSprite.color = bg;
-        valueText.color = tx;
-    }
-
-    // Panelin görünür olup olmayacağını tek yerden kontrol et
-    private void UpdateNotesPanelActive()
-    {
-        // Boş hücrede ve (seçiliyse veya kullanıcı notu varsa veya NOTE modu açıksa) göster
-        bool show =
-            value == 0 &&
-            (_isSelected || notes.Count > 0 || showAllCandidates);
-
-        if (notesPanel) notesPanel.gameObject.SetActive(show);
-    }
-
-    // Küçük font/konum ayarı
     private void ApplyNotesLayout()
     {
         if (notesPanel)
@@ -285,80 +100,238 @@ public class Cell : MonoBehaviour
             notesPanel.anchorMin = notesPanel.anchorMax = new Vector2(0f, 1f);
             notesPanel.anchoredPosition = new Vector2(6f, -6f);
         }
-            if(overrideTextSizes)
-            {
-
-            if (noteTexts != null)
-            {
-                foreach (var t in noteTexts)
-                {
-                    if (!t) continue;
-                    t.enableAutoSizing = false;
-                    t.fontSize = noteFontSize;
-                    t.alignment = TextAlignmentOptions.Center;
-                    t.raycastTarget = false;
-                }
-            }
-            if (valueText)
-            {
-                valueText.enableAutoSizing = false;
-                valueText.fontSize = valueFontSize;
-                valueText.alignment = TextAlignmentOptions.Center;
-            }
-
-        }
     }
 
-    // Not görselleri: NOTE AÇIK/KAPALI davranışı
+    // ---------- Value / Notes API ----------
+
+    public int GetValue() => value;
+
+    public void UpdateValue(int v)
+    {
+        if (isLocked) return;
+
+        v = Mathf.Clamp(v, 0, 9);
+        value = v;
+
+        if (value != 0) notes.Clear();
+
+        RedrawValueOnly();
+        UpdateNotesPanelActive();
+    }
+
+    public void ToggleNote(int n)
+    {
+        if (isLocked || value != 0) return;
+        if (n < 1 || n > 9) return;
+
+        if (notes.Contains(n)) notes.Remove(n);
+        else notes.Add(n);
+
+        RefreshNotesVisual(_lastAllowed);
+    }
+
+    public void RemoveNote(int n)
+    {
+        if (notes.Remove(n))
+            RefreshNotesVisual(_lastAllowed); // ✨ allowed state’i koru
+    }
+
+    public void ClearNotes()
+    {
+        if (notes.Count == 0) return;
+        notes.Clear();
+        RefreshNotesVisual(_lastAllowed);
+    }
+
+    public void SetShowAllCandidates(bool on)
+    {
+        _showAllCandidates = on;
+        RefreshNotesVisual(_lastAllowed);
+    }
+
+    // allowed: null ise sadece mevcut notları göster; dolu ise allowed’a göre gri/normal
     public void RefreshNotesVisual(HashSet<int> allowed)
     {
-        _lastAllowed = allowed;
+        _lastAllowed = allowed; // ✨ bir sonraki refresh’te kullan
 
-        bool show = value == 0 && (_isSelected || notes.Count > 0 || showAllCandidates);
-        if (notesPanel) notesPanel.gameObject.SetActive(show);
-        if (!show || noteTexts == null || noteTexts.Length < 9) return;
+        // panel görünürlüğü
+        UpdateNotesPanelActive();
 
-        for (int i = 1; i <= 9; i++)
+        if (noteTexts == null) return;
+
+        // yazıları çiz
+        for (int i = 0; i < 9; i++)
         {
-            var t = noteTexts[i - 1];
+            var t = noteTexts[i];
             if (!t) continue;
 
-            bool isAllowed = (allowed == null) || allowed.Contains(i);
-            bool isOn = notes.Contains(i);
+            int d = i + 1;
+            bool has = notes.Contains(d) || (_showAllCandidates && value == 0);
+            t.text = has ? d.ToString() : string.Empty;
 
-            if (!showAllCandidates)
+            if (string.IsNullOrEmpty(t.text))
             {
-                // NOTE KAPALI: sadece kullanıcının eklediği notları göster
-                if (isOn)
-                {
-                    t.text = i.ToString();
-                    t.color = noteOnColor;
-                    t.fontStyle = FontStyles.Normal;
-                }
-                else
-                {
-                    t.text = ""; // boş bırak
-                }
+                t.alpha = 1f;
                 continue;
             }
 
-            // NOTE AÇIK: tüm 1..9'u göster; yasaksa kırmızı+üstü çizili
-            t.text = i.ToString();
-            t.fontStyle = FontStyles.Normal;
-
-            if (!isAllowed)
+            // allowed’a göre tonla
+            if (allowed != null)
             {
-                t.color = noteOffColor;
-                t.fontStyle = FontStyles.Strikethrough;
-            }
-            else if (isOn)
-            {
-                t.color = noteOnColor;      // kullanıcı eklediyse siyah
+                t.alpha = allowed.Contains(d) ? 1f : 0.35f;
             }
             else
             {
-                t.color = noteMaybeColor;   // yalnız mümkün (gri)
+                t.alpha = 1f;
             }
         }
     }
+
+    private void UpdateNotesPanelActive()
+    {
+        if (!notesPanel) return;
+
+        bool shouldShow = (value == 0) && (_isSelected || notes.Count > 0 || _showAllCandidates);
+        notesPanel.gameObject.SetActive(shouldShow);
+    }
+
+    private void RedrawValueOnly()
+    {
+        if (valueText)
+        {
+            if (value == 0) valueText.text = "";
+            else valueText.text = value.ToString();
+
+            if (isLocked) valueText.color = colLockedText;
+            else if (isIncorrect) valueText.color = colIncorrectText;
+            else valueText.color = colUserText;
+
+            valueText.fontSize = valueFontSize; // autosize kapalı olduğundan bu geçerli
+        }
+    }
+
+    // ---------- Selection / Highlight ----------
+
+    public void Highlight()
+    {
+        if (_digitDimOn) return; // digit dim aktifken override etme
+        SetBGColor(colHighlightBG);
+    }
+
+    public void Select()
+    {
+        _isSelected = true;
+        if (_digitDimOn) return;
+        SetBGColor(colSelectBG);
+        UpdateNotesPanelActive();
+    }
+
+    public void ResetVisual()
+    {
+        _isSelected = false;
+        if (_digitDimOn) return; // digit highlight dim aktifse onun kontrolüne bırak
+        SetBGColor(colNormalBG);
+
+        // text rengi durumu
+        if (valueText)
+        {
+            if (value == 0) valueText.color = colUserText;
+            else valueText.color = isLocked ? colLockedText : (isIncorrect ? colIncorrectText : colUserText);
+        }
+
+        UpdateNotesPanelActive();
+    }
+
+    // GameManager, seçim temizlerken kullanır (reset + not paneli çiz)
+    public void Reset()
+    {
+        ResetVisual();
+        RefreshNotesVisual(_lastAllowed);
+    }
+
+    public void UpdateWin()
+    {
+        // İstersen küçük bir animasyon rengi
+        // Şimdilik sadece doğru metin rengini garantile.
+        if (valueText) valueText.color = colUserText;
+    }
+
+    // ----- Digit highlight (board-wide) -----
+    // on=false → digit dim kapat; on=true → match olanlar normal, olmayanlar dim
+    public void SetDigitHighlight(bool on, bool match, float dimAlpha)
+    {
+        _digitDimOn = on;
+
+        if (!on)
+        {
+            // restore
+            SetBGColor(colNormalBG);
+            if (valueText) valueText.color = (value == 0) ? colUserText : (isLocked ? colLockedText : (isIncorrect ? colIncorrectText : colUserText));
+            return;
+        }
+
+        // DIM uygula: eşleşmeyenleri soluklaştır
+        Color bg = colNormalBG;
+        if (!match)
+        {
+            bg.a *= (1f - (1f - dimAlpha)); // hafifçe sol
+        }
+        SetBGColor(bg);
+
+        if (valueText)
+        {
+            var t = valueText.color;
+            t.a = match ? 1f : dimAlpha;
+            valueText.color = t;
+        }
+    }
+
+    // ---------- Utils ----------
+
+    private Color GetBGColor()
+    {
+        if (bgImage) return bgImage.color;
+        if (bgSprite) return bgSprite.color;
+        return Color.white;
+    }
+
+    private void SetBGColor(Color c)
+    {
+        if (bgImage) bgImage.color = c;
+        if (bgSprite) bgSprite.color = c;
+    }
+
+#if UNITY_EDITOR
+    // Editor konforu: çocuklardan otomatik doldur ve uyar
+    private void OnValidate()
+    {
+        // value & note yazılarının UI güvenli ayarları
+        ApplyRaycastAndSizing();
+        ApplyNotesLayout();
+
+        // noteTexts yoksa/eksikse otomatik topla (isim sırasına göre)
+        if (noteTexts == null || noteTexts.Length != 9)
+            noteTexts = new TMP_Text[9];
+
+        // Çocuklardan "Note_1..Note_9" isimli TMP_Text’leri bulmaya çalış
+        var tmps = GetComponentsInChildren<TMP_Text>(true);
+        for (int i = 0; i < 9; i++)
+        {
+            string want = $"Note_{i+1}";
+            foreach (var t in tmps)
+            {
+                if (t.name == want) { noteTexts[i] = t; break; }
+            }
+        }
+
+        // Uyarılar
+        for (int i = 0; i < 9; i++)
+        {
+            if (!noteTexts[i])
+                Debug.LogWarning($"[Cell:{name}] noteTexts[{i}] atanmamış. (Note_{i+1}) bekleniyor.", this);
+        }
+        if (!valueText) Debug.LogWarning($"[Cell:{name}] valueText atanmadı.", this);
+        if (!bgImage && !bgSprite) Debug.LogWarning($"[Cell:{name}] bgImage/bgSprite atanmadı (arkaplan rengi verilemeyecek).", this);
+    }
+#endif
 }
