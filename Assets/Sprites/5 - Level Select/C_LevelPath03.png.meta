@@ -1,0 +1,1963 @@
+fileFormatVersion: 2
+guid: 11b00594a0d054a47b93518b9b5d8735
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1033269739527908346
+    second: C_LevelPath03_0
+  - first:
+      213: -4195133354907775405
+    second: C_LevelPath03_1
+  - first:
+      213: 1825426490324468101
+    second: C_LevelPath03_2
+  - first:
+      213: 1349902054093499144
+    second: C_LevelPath03_3
+  - first:
+      213: -3763855575926322150
+    second: C_LevelPath03_4
+  - first:
+      213: 7327358273940301778
+    second: C_LevelPath03_5
+  - first:
+      213: 309565191119305227
+    second: C_LevelPath03_6
+  - first:
+      213: 4790489348513614800
+    second: C_LevelPath03_7
+  - first:
+      213: -1953231162525415011
+    second: C_LevelPath03_8
+  - first:
+      213: 8322561788454648289
+    second: C_LevelPath03_9
+  - first:
+      213: -6952115105476293795
+    second: C_LevelPath03_10
+  - first:
+      213: -9188381117660563368
+    second: C_LevelPath03_11
+  - first:
+      213: 965475889222440143
+    second: C_LevelPath03_12
+  - first:
+      213: 2602087665760956862
+    second: C_LevelPath03_13
+  - first:
+      213: 6412408907141501094
+    second: C_LevelPath03_14
+  - first:
+      213: -581057336048031184
+    second: C_LevelPath03_15
+  - first:
+      213: -4367003442120495829
+    second: C_LevelPath03_16
+  - first:
+      213: -4743447995815309136
+    second: C_LevelPath03_17
+  - first:
+      213: -3318940562499552884
+    second: C_LevelPath03_18
+  - first:
+      213: 7780248285230794148
+    second: C_LevelPath03_19
+  - first:
+      213: 983851856311462486
+    second: C_LevelPath03_20
+  - first:
+      213: 8985434679876928327
+    second: C_LevelPath03_21
+  - first:
+      213: 7547450081310072021
+    second: C_LevelPath03_22
+  - first:
+      213: 2483867200121866221
+    second: C_LevelPath03_23
+  - first:
+      213: 19595278268383652
+    second: C_LevelPath03_24
+  - first:
+      213: -346555223359468664
+    second: C_LevelPath03_25
+  - first:
+      213: -7621087183347629818
+    second: C_LevelPath03_26
+  - first:
+      213: 867745470534716087
+    second: C_LevelPath03_27
+  - first:
+      213: -1120328566023397485
+    second: C_LevelPath03_28
+  - first:
+      213: 399133725807402036
+    second: C_LevelPath03_29
+  - first:
+      213: 7798495233957340741
+    second: C_LevelPath03_30
+  - first:
+      213: 658210569962747605
+    second: C_LevelPath03_31
+  - first:
+      213: -2449071796969886668
+    second: C_LevelPath03_32
+  - first:
+      213: 3877339316225886600
+    second: C_LevelPath03_33
+  - first:
+      213: -2896961450381826542
+    second: C_LevelPath03_34
+  - first:
+      213: -8307310350866022530
+    second: C_LevelPath03_35
+  - first:
+      213: -1682044336953256844
+    second: C_LevelPath03_36
+  - first:
+      213: -5190376784845614572
+    second: C_LevelPath03_37
+  - first:
+      213: 7363044628188148080
+    second: C_LevelPath03_38
+  - first:
+      213: 5727694383971403065
+    second: C_LevelPath03_39
+  - first:
+      213: 882527142733215410
+    second: C_LevelPath03_40
+  - first:
+      213: -6936608306066013570
+    second: C_LevelPath03_41
+  - first:
+      213: 6892502713247801139
+    second: C_LevelPath03_42
+  - first:
+      213: -6081273796477550805
+    second: C_LevelPath03_43
+  - first:
+      213: 3993805632922985035
+    second: C_LevelPath03_44
+  - first:
+      213: 5600117883957580206
+    second: C_LevelPath03_45
+  - first:
+      213: 930520699112267744
+    second: C_LevelPath03_46
+  - first:
+      213: -1762827807194488521
+    second: C_LevelPath03_47
+  - first:
+      213: 3409925463936259261
+    second: C_LevelPath03_48
+  - first:
+      213: -8555782444890109207
+    second: C_LevelPath03_49
+  - first:
+      213: -6203039193328996223
+    second: C_LevelPath03_50
+  - first:
+      213: -4867740641299378307
+    second: C_LevelPath03_51
+  - first:
+      213: 8163490322581113073
+    second: C_LevelPath03_52
+  - first:
+      213: -6948069978111254866
+    second: C_LevelPath03_53
+  - first:
+      213: 6124331533112032411
+    second: C_LevelPath03_54
+  - first:
+      213: 4680732045474955904
+    second: C_LevelPath03_55
+  - first:
+      213: 5024879099030635314
+    second: C_LevelPath03_56
+  - first:
+      213: 6669851665431691729
+    second: C_LevelPath03_57
+  - first:
+      213: -8669657474918974791
+    second: C_LevelPath03_58
+  - first:
+      213: -8203917094385604139
+    second: C_LevelPath03_59
+  - first:
+      213: -1418807526451413725
+    second: C_LevelPath03_60
+  - first:
+      213: -5552464598465200317
+    second: C_LevelPath03_61
+  - first:
+      213: 5962043737937053544
+    second: C_LevelPath03_62
+  - first:
+      213: 1821384434197920681
+    second: C_LevelPath03_63
+  - first:
+      213: 712768026867491121
+    second: C_LevelPath03_64
+  - first:
+      213: 9188442306386435486
+    second: C_LevelPath03_65
+  - first:
+      213: 3929713280609845781
+    second: C_LevelPath03_66
+  - first:
+      213: -2912012131674503845
+    second: C_LevelPath03_67
+  - first:
+      213: 3107756811728543334
+    second: C_LevelPath03_68
+  - first:
+      213: 5186608658064018393
+    second: C_LevelPath03_69
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: C_LevelPath03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4245
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604574a75a619a1f0800000000000000
+      internalID: -1033269739527908346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_1
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 4172
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e4453c074e7c5c0800000000000000
+      internalID: -4195133354907775405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_2
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 4100
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581c06fa8b7355910800000000000000
+      internalID: 1825426490324468101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 4028
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b20df14c0dbb210800000000000000
+      internalID: 1349902054093499144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 3956
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc903ab4914cbc0800000000000000
+      internalID: -3763855575926322150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_5
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 3885
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d72b34378100b560800000000000000
+      internalID: 7327358273940301778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_6
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 3814
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0afd73b6ebcb4400800000000000000
+      internalID: 309565191119305227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_7
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3743
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db427e6eac3b7240800000000000000
+      internalID: 4790489348513614800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_8
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 3671
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9903793b9ab4e4e0800000000000000
+      internalID: -1953231162525415011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_9
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 3600
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9341e0addaf7370800000000000000
+      internalID: 8322561788454648289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_10
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 3529
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b457c3520258f90800000000000000
+      internalID: -6952115105476293795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_11
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 3458
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8587fec3e005c7080800000000000000
+      internalID: -9188381117660563368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_12
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 3388
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4de48b43f066d00800000000000000
+      internalID: 965475889222440143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_13
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 3319
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb17b1012f87c1420800000000000000
+      internalID: 2602087665760956862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_14
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 3251
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a058b83de37df850800000000000000
+      internalID: 6412408907141501094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_15
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 3185
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ae8b27e6bafe7f0800000000000000
+      internalID: -581057336048031184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_16
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 3121
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2def7bb1894563c0800000000000000
+      internalID: -4367003442120495829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_17
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 3059
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0d3eefd23eb2eb0800000000000000
+      internalID: -4743447995815309136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_18
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 3001
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8934959421c0f1d0800000000000000
+      internalID: -3318940562499552884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 2945
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a50689089ef8fb60800000000000000
+      internalID: 7780248285230794148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_20
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 2893
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aad07fc0857ad00800000000000000
+      internalID: 983851856311462486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_21
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 2843
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7434a860c3da2bc70800000000000000
+      internalID: 8985434679876928327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_22
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 2796
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcda706cddedb860800000000000000
+      internalID: 7547450081310072021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_23
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 2753
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de70284fe08787220800000000000000
+      internalID: 2483867200121866221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_24
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 2712
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a146704dcd954000800000000000000
+      internalID: 19595278268383652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_25
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 2672
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b4a984cd9c03bf0800000000000000
+      internalID: -346555223359468664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_26
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 2634
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6014842c5957c3690800000000000000
+      internalID: -7621087183347629818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_27
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 2591
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba0dae68e9da0c00800000000000000
+      internalID: 867745470534716087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_28
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 2546
+        width: 46
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fd37eda1bc370f0800000000000000
+      internalID: -1120328566023397485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_29
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 2494
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cd0a842020a8500800000000000000
+      internalID: 399133725807402036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_30
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 2433
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546aa9ad812d93c60800000000000000
+      internalID: 7798495233957340741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_31
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 2365
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6790aa60f622900800000000000000
+      internalID: 658210569962747605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_32
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 2293
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43cae282d26230ed0800000000000000
+      internalID: -2449071796969886668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_33
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 2219
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889cc49a0931fc530800000000000000
+      internalID: 3877339316225886600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_34
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 2142
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216adfdd8ecebc7d0800000000000000
+      internalID: -2896961450381826542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_35
+      rect:
+        serializedVersion: 2
+        x: 1349
+        y: 2066
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f74b9ff3186bc80800000000000000
+      internalID: -8307310350866022530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_36
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 1991
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474917f569d28a8e0800000000000000
+      internalID: -1682044336953256844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_37
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 1916
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412d7d060d318f7b0800000000000000
+      internalID: -5190376784845614572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_38
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 1844
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 071b088041ace2660800000000000000
+      internalID: 7363044628188148080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_39
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 1774
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358d9212bbdc7f40800000000000000
+      internalID: 5727694383971403065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_40
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 1707
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6f04fa2cd5f3c00800000000000000
+      internalID: 882527142733215410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_41
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 1644
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7249e25f773cbf90800000000000000
+      internalID: -6936608306066013570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_42
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 1585
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33f1d8c13b617af50800000000000000
+      internalID: 6892502713247801139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_43
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 1484
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f701bb3b9fa9ba0800000000000000
+      internalID: -6081273796477550805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_44
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 1531
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4224542019dc6730800000000000000
+      internalID: 3993805632922985035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_45
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1415
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea19a957b8d97bd40800000000000000
+      internalID: 5600117883957580206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_46
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 1446
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef1cbe45afd9ec00800000000000000
+      internalID: 930520699112267744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_47
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1361
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731edfff27d2987e0800000000000000
+      internalID: -1762827807194488521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_48
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1387
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4da74942d725f20800000000000000
+      internalID: 3409925463936259261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_49
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 1295
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea4dc46231c34980800000000000000
+      internalID: -8555782444890109207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_50
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 1331
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180bcc108b06ae9a0800000000000000
+      internalID: -6203039193328996223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_51
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1207
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f4e985daf427cb0800000000000000
+      internalID: -4867740641299378307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_52
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 1254
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f849c4423b8a4170800000000000000
+      internalID: 8163490322581113073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_53
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 1156
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eae5f18da2f739f90800000000000000
+      internalID: -6948069978111254866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_54
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1101
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9cbdddc41ffdf450800000000000000
+      internalID: 6124331533112032411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_55
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1042
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082825beefc45f040800000000000000
+      internalID: 4680732045474955904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_56
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 980
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2338109eae4fbb540800000000000000
+      internalID: 5024879099030635314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_57
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 915
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d18a9650c2109c50800000000000000
+      internalID: 6669851665431691729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_58
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 848
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baf42bd5703fa780800000000000000
+      internalID: -8669657474918974791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_59
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 779
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9246e6ed4d52e80800000000000000
+      internalID: -8203917094385604139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_60
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 708
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d763562126f4ce0800000000000000
+      internalID: -1418807526451413725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_61
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 635
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fbc8caddea1f2b0800000000000000
+      internalID: -5552464598465200317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_62
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 562
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867841ff03f6db250800000000000000
+      internalID: 5962043737937053544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_63
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 488
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abfac72e7bd64910800000000000000
+      internalID: 1821384434197920681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_64
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 413
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13161b87eb244e900800000000000000
+      internalID: 712768026867491121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_65
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 337
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d955f5897e38f70800000000000000
+      internalID: 9188442306386435486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_66
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 261
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51282ef7865298630800000000000000
+      internalID: 3929713280609845781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_67
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 185
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55c9ed05647697d0800000000000000
+      internalID: -2912012131674503845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_68
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 108
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e516bca58f02b20800000000000000
+      internalID: 3107756811728543334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: C_LevelPath03_69
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 32
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db0fdc38198af740800000000000000
+      internalID: 5186608658064018393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      C_LevelPath03_0: -1033269739527908346
+      C_LevelPath03_1: -4195133354907775405
+      C_LevelPath03_10: -6952115105476293795
+      C_LevelPath03_11: -9188381117660563368
+      C_LevelPath03_12: 965475889222440143
+      C_LevelPath03_13: 2602087665760956862
+      C_LevelPath03_14: 6412408907141501094
+      C_LevelPath03_15: -581057336048031184
+      C_LevelPath03_16: -4367003442120495829
+      C_LevelPath03_17: -4743447995815309136
+      C_LevelPath03_18: -3318940562499552884
+      C_LevelPath03_19: 7780248285230794148
+      C_LevelPath03_2: 1825426490324468101
+      C_LevelPath03_20: 983851856311462486
+      C_LevelPath03_21: 8985434679876928327
+      C_LevelPath03_22: 7547450081310072021
+      C_LevelPath03_23: 2483867200121866221
+      C_LevelPath03_24: 19595278268383652
+      C_LevelPath03_25: -346555223359468664
+      C_LevelPath03_26: -7621087183347629818
+      C_LevelPath03_27: 867745470534716087
+      C_LevelPath03_28: -1120328566023397485
+      C_LevelPath03_29: 399133725807402036
+      C_LevelPath03_3: 1349902054093499144
+      C_LevelPath03_30: 7798495233957340741
+      C_LevelPath03_31: 658210569962747605
+      C_LevelPath03_32: -2449071796969886668
+      C_LevelPath03_33: 3877339316225886600
+      C_LevelPath03_34: -2896961450381826542
+      C_LevelPath03_35: -8307310350866022530
+      C_LevelPath03_36: -1682044336953256844
+      C_LevelPath03_37: -5190376784845614572
+      C_LevelPath03_38: 7363044628188148080
+      C_LevelPath03_39: 5727694383971403065
+      C_LevelPath03_4: -3763855575926322150
+      C_LevelPath03_40: 882527142733215410
+      C_LevelPath03_41: -6936608306066013570
+      C_LevelPath03_42: 6892502713247801139
+      C_LevelPath03_43: -6081273796477550805
+      C_LevelPath03_44: 3993805632922985035
+      C_LevelPath03_45: 5600117883957580206
+      C_LevelPath03_46: 930520699112267744
+      C_LevelPath03_47: -1762827807194488521
+      C_LevelPath03_48: 3409925463936259261
+      C_LevelPath03_49: -8555782444890109207
+      C_LevelPath03_5: 7327358273940301778
+      C_LevelPath03_50: -6203039193328996223
+      C_LevelPath03_51: -4867740641299378307
+      C_LevelPath03_52: 8163490322581113073
+      C_LevelPath03_53: -6948069978111254866
+      C_LevelPath03_54: 6124331533112032411
+      C_LevelPath03_55: 4680732045474955904
+      C_LevelPath03_56: 5024879099030635314
+      C_LevelPath03_57: 6669851665431691729
+      C_LevelPath03_58: -8669657474918974791
+      C_LevelPath03_59: -8203917094385604139
+      C_LevelPath03_6: 309565191119305227
+      C_LevelPath03_60: -1418807526451413725
+      C_LevelPath03_61: -5552464598465200317
+      C_LevelPath03_62: 5962043737937053544
+      C_LevelPath03_63: 1821384434197920681
+      C_LevelPath03_64: 712768026867491121
+      C_LevelPath03_65: 9188442306386435486
+      C_LevelPath03_66: 3929713280609845781
+      C_LevelPath03_67: -2912012131674503845
+      C_LevelPath03_68: 3107756811728543334
+      C_LevelPath03_69: 5186608658064018393
+      C_LevelPath03_7: 4790489348513614800
+      C_LevelPath03_8: -1953231162525415011
+      C_LevelPath03_9: 8322561788454648289
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

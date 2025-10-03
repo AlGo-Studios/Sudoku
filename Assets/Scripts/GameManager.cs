@@ -40,6 +40,10 @@ public class GameManager : MonoBehaviour
         selectedCell = null;
         cells = new Cell[GRID_SIZE, GRID_SIZE];
 
+        var db = LevelRepository.LoadFromResources();
+        int level = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
+        Debug.Log($"[GameManager] Selected Level = {level} / {db.levels.Count}");
+
         SpawnCells();
 
         ForEachCell(c =>
@@ -128,7 +132,7 @@ public class GameManager : MonoBehaviour
         int level = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
         if (levelText) levelText.text = $"LEVEL {level}";
 
-        int[,] puzzle   = LevelRepository.Unflatten(db.levels[level - 1].puzzle);
+        int[,] puzzle = LevelRepository.Unflatten(db.levels[level - 1].puzzle);
         int[,] solution = LevelRepository.Unflatten(db.levels[level - 1].solution);
         this.solution = solution;
 
@@ -404,7 +408,7 @@ public class GameManager : MonoBehaviour
             btn.interactable = canUse;
 
             var img = btn.GetComponent<Image>();
-            if (img) img.color = canUse ? new Color(1,1,1,1) : new Color(1,1,1,0.35f);
+            if (img) img.color = canUse ? new Color(1, 1, 1, 1) : new Color(1, 1, 1, 0.35f);
         }
     }
 
@@ -452,7 +456,7 @@ public class GameManager : MonoBehaviour
 
     public void RestartGame()
     {
-        UnityEngine.SceneManagement.SceneManager.LoadScene(0);
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Gameplay");
     }
 
     private void ForEachCell(System.Action<Cell> action)

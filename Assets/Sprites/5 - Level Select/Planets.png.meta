@@ -1,0 +1,1488 @@
+fileFormatVersion: 2
+guid: f9d4517f9a83a4bb682cde428695ab66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6578029921566799198
+    second: Planets_0
+  - first:
+      213: -4762131440615872945
+    second: Planets_1
+  - first:
+      213: 1337643087485978474
+    second: Planets_2
+  - first:
+      213: -7671769539438501261
+    second: Planets_3
+  - first:
+      213: 1120779272971944614
+    second: Planets_4
+  - first:
+      213: -3780951082168270174
+    second: Planets_5
+  - first:
+      213: -7711649549513325243
+    second: Planets_6
+  - first:
+      213: -983833713556717725
+    second: Planets_7
+  - first:
+      213: 7532323280700614678
+    second: Planets_8
+  - first:
+      213: -1786810640380430630
+    second: Planets_9
+  - first:
+      213: 3854864651819781716
+    second: Planets_10
+  - first:
+      213: -293121060740791323
+    second: Planets_11
+  - first:
+      213: -7788649065993471145
+    second: Planets_12
+  - first:
+      213: 7336592903002817553
+    second: Planets_13
+  - first:
+      213: 3773780440222339787
+    second: Planets_14
+  - first:
+      213: 6060349361780291894
+    second: Planets_15
+  - first:
+      213: 6929271652985384194
+    second: Planets_16
+  - first:
+      213: 7942224917483696242
+    second: Planets_17
+  - first:
+      213: -5400054067601143655
+    second: Planets_18
+  - first:
+      213: -9077254668234566119
+    second: Planets_19
+  - first:
+      213: 5501009836340690789
+    second: Planets_20
+  - first:
+      213: -44149363616792435
+    second: Planets_21
+  - first:
+      213: -7173394648584050539
+    second: Planets_22
+  - first:
+      213: -2592165731149468856
+    second: Planets_23
+  - first:
+      213: 8134060078800664699
+    second: Planets_24
+  - first:
+      213: -2749333773628631567
+    second: Planets_25
+  - first:
+      213: 9202043646686719687
+    second: Planets_26
+  - first:
+      213: 8142712726940697687
+    second: Planets_27
+  - first:
+      213: 8590807426981067478
+    second: Planets_28
+  - first:
+      213: 8159284202564989235
+    second: Planets_29
+  - first:
+      213: -7098701518554926547
+    second: Planets_30
+  - first:
+      213: -4396892672412258098
+    second: Planets_31
+  - first:
+      213: 484921892130108775
+    second: Planets_32
+  - first:
+      213: -5614722972266680476
+    second: Planets_33
+  - first:
+      213: 4072677607848342150
+    second: Planets_34
+  - first:
+      213: -7497259920294319258
+    second: Planets_35
+  - first:
+      213: -7637348263228408764
+    second: Planets_36
+  - first:
+      213: -921413412074776018
+    second: Planets_37
+  - first:
+      213: -2911255516965162656
+    second: Planets_38
+  - first:
+      213: 2562277968316195444
+    second: Planets_39
+  - first:
+      213: 5837465577007805581
+    second: Planets_40
+  - first:
+      213: -377329763099679844
+    second: Planets_41
+  - first:
+      213: 6860790843320622751
+    second: Planets_42
+  - first:
+      213: 305104858230086817
+    second: Planets_43
+  - first:
+      213: 2101353356866183625
+    second: Planets_44
+  - first:
+      213: 3394152187981402258
+    second: Planets_45
+  - first:
+      213: -4917882693973737699
+    second: Planets_46
+  - first:
+      213: 4429726118668636147
+    second: Planets_47
+  - first:
+      213: -7940519303374804153
+    second: Planets_48
+  - first:
+      213: 7750127939136042069
+    second: Planets_49
+  - first:
+      213: -4896006301221589490
+    second: Planets_50
+  - first:
+      213: 5794984306547640947
+    second: Planets_51
+  - first:
+      213: 2480651482406863125
+    second: Planets_52
+  - first:
+      213: 8850176558848208356
+    second: Planets_53
+  - first:
+      213: -6624022264240790822
+    second: Planets_54
+  - first:
+      213: -685348395261744094
+    second: Planets_55
+  - first:
+      213: 5309977748034968523
+    second: Planets_56
+  - first:
+      213: 7485860261048759187
+    second: Planets_57
+  - first:
+      213: -7416342523498167904
+    second: Planets_58
+  - first:
+      213: 1317965167930271470
+    second: Planets_59
+  - first:
+      213: 8146188670044927274
+    second: Planets_60
+  - first:
+      213: 1645691387351632041
+    second: Planets_61
+  - first:
+      213: 3943238015778182602
+    second: Planets_62
+  - first:
+      213: -7948602708350150971
+    second: Planets_63
+  - first:
+      213: 8527498668046005958
+    second: Planets_64
+  - first:
+      213: -9216720160419896194
+    second: Planets_65
+  - first:
+      213: -6104176189916935512
+    second: Planets_66
+  - first:
+      213: -654268284179432852
+    second: Planets_67
+  - first:
+      213: 1513448047075231712
+    second: Planets_68
+  - first:
+      213: 6722136450105099455
+    second: Planets_69
+  - first:
+      213: -7453183661692234771
+    second: Planets_70
+  - first:
+      213: -3039709779697685592
+    second: Planets_71
+  - first:
+      213: -83670502627543682
+    second: Planets_72
+  - first:
+      213: 945689483534008090
+    second: Planets_73
+  - first:
+      213: -5440773810229904235
+    second: Planets_74
+  - first:
+      213: 6935354095969903408
+    second: Planets_75
+  - first:
+      213: -3908401385173278931
+    second: Planets_76
+  - first:
+      213: 2644363185423786968
+    second: Planets_77
+  - first:
+      213: -3762153643420107402
+    second: Planets_78
+  - first:
+      213: 8375872919191776415
+    second: Planets_79
+  - first:
+      213: 3336637926597164969
+    second: Planets_80
+  - first:
+      213: -6212902010055855203
+    second: Planets_81
+  - first:
+      213: 107391865171184191
+    second: Planets_82
+  - first:
+      213: 7332711805438354189
+    second: Planets_83
+  - first:
+      213: 3643782933852076822
+    second: Planets_84
+  - first:
+      213: 359045311028253476
+    second: Planets_85
+  - first:
+      213: -4394566692808225824
+    second: Planets_86
+  - first:
+      213: -6096379093765672754
+    second: Planets_87
+  - first:
+      213: 2363400620613017117
+    second: Planets_88
+  - first:
+      213: 7339451200557360529
+    second: Planets_89
+  - first:
+      213: -3588248534029262621
+    second: Planets_90
+  - first:
+      213: 7434209254806335274
+    second: Planets_91
+  - first:
+      213: -3774961545915084904
+    second: Planets_92
+  - first:
+      213: 4828213177292014041
+    second: Planets_93
+  - first:
+      213: 55776469064284790
+    second: Planets_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Planets_4
+      rect:
+        serializedVersion: 2
+        x: 2423
+        y: 6372
+        width: 450
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67cbd90d43409210800000000000000
+      internalID: 1337643087485978474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_3
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 6401
+        width: 425
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ff5693378b852f0800000000000000
+      internalID: -983833713556717725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 6386
+        width: 435
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad67c338039f337e0800000000000000
+      internalID: -1786810640380430630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 6372
+        width: 475
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e30c52c2ff9eebf0800000000000000
+      internalID: -293121060740791323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_5
+      rect:
+        serializedVersion: 2
+        x: 3251
+        y: 6384
+        width: 400
+        height: 425
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1148225df50d0d560800000000000000
+      internalID: 7336592903002817553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_6
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 5576
+        width: 400
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9165f1cf8fc170280800000000000000
+      internalID: -9077254668234566119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_7
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 5566
+        width: 450
+        height: 475
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f3401fc43875c40800000000000000
+      internalID: 5501009836340690789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_8
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 5578
+        width: 475
+        height: 475
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598a579c29bf27c90800000000000000
+      internalID: -7173394648584050539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_9
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 5589
+        width: 420
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78799aab8cf1e070800000000000000
+      internalID: 8134060078800664699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_10
+      rect:
+        serializedVersion: 2
+        x: 3233
+        y: 5591
+        width: 440
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cee66031f934bf70800000000000000
+      internalID: 9202043646686719687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 4804
+        width: 413
+        height: 414
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0795109691bf2c0800000000000000
+      internalID: -4396892672412258098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_12
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 4797
+        width: 417
+        height: 417
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765b93444e9cab600800000000000000
+      internalID: 484921892130108775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_13
+      rect:
+        serializedVersion: 2
+        x: 1643
+        y: 4801
+        width: 413
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fa1dd643f7412b0800000000000000
+      internalID: -5614722972266680476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_14
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 4759
+        width: 416
+        height: 480
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682fc74d4be058830800000000000000
+      internalID: 4072677607848342150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_15
+      rect:
+        serializedVersion: 2
+        x: 3230
+        y: 4780
+        width: 447
+        height: 447
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44cf2501830b20690800000000000000
+      internalID: -7637348263228408764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 3971
+        width: 455
+        height: 470
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472eb459c3a0f8320800000000000000
+      internalID: 2562277968316195444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_17
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 3974
+        width: 450
+        height: 460
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84fe1a9308d20150800000000000000
+      internalID: 5837465577007805581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_20
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 3913
+        width: 675
+        height: 580
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9ed0660cec663f50800000000000000
+      internalID: 6860790843320622751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_18
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 3972
+        width: 410
+        height: 455
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acdc068043fb3400800000000000000
+      internalID: 305104858230086817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_19
+      rect:
+        serializedVersion: 2
+        x: 2428
+        y: 3977
+        width: 450
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1659f9eb1892d10800000000000000
+      internalID: 2101353356866183625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3142
+        width: 500
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0eec9d8534ed0cb0800000000000000
+      internalID: -4896006301221589490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_22
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 3197
+        width: 410
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5114864516b0d6220800000000000000
+      internalID: 2480651482406863125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_23
+      rect:
+        serializedVersion: 2
+        x: 1577
+        y: 3186
+        width: 540
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ede2a5a0b422da70800000000000000
+      internalID: 8850176558848208356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_24
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 3194
+        width: 415
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c2a0104472d76f0800000000000000
+      internalID: -685348395261744094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_25
+      rect:
+        serializedVersion: 2
+        x: 3227
+        y: 3194
+        width: 440
+        height: 425
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb5adcd0a4d0b940800000000000000
+      internalID: 5309977748034968523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_26
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2399
+        width: 480
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25f65f5f631d0170800000000000000
+      internalID: 8146188670044927274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_28
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 2367
+        width: 485
+        height: 475
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5564b451239b630800000000000000
+      internalID: 3943238015778182602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_30
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 2353
+        width: 475
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c6d41443f3e0b190800000000000000
+      internalID: -7948602708350150971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_27
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 2396
+        width: 440
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e74adfba8d1a71080800000000000000
+      internalID: -9216720160419896194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_29
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 2394
+        width: 420
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa8a99b81c994ba0800000000000000
+      internalID: -6104176189916935512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1582
+        width: 515
+        height: 440
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ffdd52393cf1d00800000000000000
+      internalID: 945689483534008090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_32
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1593
+        width: 440
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c7ff9cb0d7e74b0800000000000000
+      internalID: -5440773810229904235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_33
+      rect:
+        serializedVersion: 2
+        x: 1641
+        y: 1595
+        width: 420
+        height: 420
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03326d12ec35f3060800000000000000
+      internalID: 6935354095969903408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_34
+      rect:
+        serializedVersion: 2
+        x: 2417
+        y: 1571
+        width: 460
+        height: 460
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f1a15d5a192c9c0800000000000000
+      internalID: -3908401385173278931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_35
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 1604
+        width: 415
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d32e448e4aa2b420800000000000000
+      internalID: 2644363185423786968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_36
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 792
+        width: 425
+        height: 425
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af7be6148e1e4e20800000000000000
+      internalID: 3336637926597164969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_37
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 701
+        width: 700
+        height: 600
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d937f4a0a8657c9a0800000000000000
+      internalID: -6212902010055855203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_38
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 752
+        width: 475
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d036773698603c560800000000000000
+      internalID: 7332711805438354189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_39
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 775
+        width: 450
+        height: 450
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61b32e2d541519230800000000000000
+      internalID: 3643782933852076822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_40
+      rect:
+        serializedVersion: 2
+        x: 3238
+        y: 803
+        width: 430
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423db1edec59bf400800000000000000
+      internalID: 359045311028253476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_41
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 440
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0ae5b38faf33ec0800000000000000
+      internalID: -3588248534029262621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_42
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 0
+        width: 420
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f27aadded9b2760800000000000000
+      internalID: 7434209254806335274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_43
+      rect:
+        serializedVersion: 2
+        x: 1634
+        y: 1
+        width: 440
+        height: 416
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89fc8fe7974ac9bc0800000000000000
+      internalID: -3774961545915084904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_44
+      rect:
+        serializedVersion: 2
+        x: 2439
+        y: 0
+        width: 420
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1c954cd42410340800000000000000
+      internalID: 4828213177292014041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planets_45
+      rect:
+        serializedVersion: 2
+        x: 3223
+        y: 0
+        width: 460
+        height: 430
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67af661376826c000800000000000000
+      internalID: 55776469064284790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cfe7148276067474da6f617efe72c8b3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Planets_0: 6578029921566799198
+      Planets_1: -1786810640380430630
+      Planets_10: 9202043646686719687
+      Planets_11: -4396892672412258098
+      Planets_12: 484921892130108775
+      Planets_13: -5614722972266680476
+      Planets_14: 4072677607848342150
+      Planets_15: -7637348263228408764
+      Planets_16: 2562277968316195444
+      Planets_17: 5837465577007805581
+      Planets_18: 305104858230086817
+      Planets_19: 2101353356866183625
+      Planets_2: -293121060740791323
+      Planets_20: 6860790843320622751
+      Planets_21: -4896006301221589490
+      Planets_22: 2480651482406863125
+      Planets_23: 8850176558848208356
+      Planets_24: -685348395261744094
+      Planets_25: 5309977748034968523
+      Planets_26: 8146188670044927274
+      Planets_27: -9216720160419896194
+      Planets_28: 3943238015778182602
+      Planets_29: -6104176189916935512
+      Planets_3: -983833713556717725
+      Planets_30: -7948602708350150971
+      Planets_31: 945689483534008090
+      Planets_32: -5440773810229904235
+      Planets_33: 6935354095969903408
+      Planets_34: -3908401385173278931
+      Planets_35: 2644363185423786968
+      Planets_36: 3336637926597164969
+      Planets_37: -6212902010055855203
+      Planets_38: 7332711805438354189
+      Planets_39: 3643782933852076822
+      Planets_4: 1337643087485978474
+      Planets_40: 359045311028253476
+      Planets_41: -3588248534029262621
+      Planets_42: 7434209254806335274
+      Planets_43: -3774961545915084904
+      Planets_44: 4828213177292014041
+      Planets_45: 55776469064284790
+      Planets_46: -4917882693973737699
+      Planets_47: 4429726118668636147
+      Planets_48: -7940519303374804153
+      Planets_49: 7750127939136042069
+      Planets_5: 7336592903002817553
+      Planets_51: 5794984306547640947
+      Planets_54: -6624022264240790822
+      Planets_57: 7485860261048759187
+      Planets_58: -7416342523498167904
+      Planets_59: 1317965167930271470
+      Planets_6: -9077254668234566119
+      Planets_61: 1645691387351632041
+      Planets_64: 8527498668046005958
+      Planets_67: -654268284179432852
+      Planets_68: 1513448047075231712
+      Planets_69: 6722136450105099455
+      Planets_7: 5501009836340690789
+      Planets_70: -7453183661692234771
+      Planets_71: -3039709779697685592
+      Planets_72: -83670502627543682
+      Planets_78: -3762153643420107402
+      Planets_79: 8375872919191776415
+      Planets_8: -7173394648584050539
+      Planets_82: 107391865171184191
+      Planets_86: -4394566692808225824
+      Planets_87: -6096379093765672754
+      Planets_88: 2363400620613017117
+      Planets_89: 7339451200557360529
+      Planets_9: 8134060078800664699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 652f84fcf313d458d8913ff283c1d7c9, type: 3}
+  m_Name: Theme Database
+  m_EditorClassIdentifier: 
+  themes:
+  - {fileID: 11400000, guid: 545016d294b4a417db5c8ace9769395b, type: 2}
+  - {fileID: 11400000, guid: cf1aedd5bafa947a6b76611146593827, type: 2}
+  - {fileID: 11400000, guid: 89813d517fa7644dc88bee7b98b8f00b, type: 2}
+  - {fileID: 11400000, guid: 683c4afcf21024e5da0c30457b9034a8, type: 2}
+  - {fileID: 11400000, guid: d2709d1a5849942c6b85f24b7f988806, type: 2}
+  - {fileID: 11400000, guid: 0615b8acb2edd49c1839b3da42266b37, type: 2}
