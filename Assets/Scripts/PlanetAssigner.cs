@@ -13,7 +13,7 @@ public class PlanetAssigner : MonoBehaviour
     [Header("Setup")]
     public Transform anchorsParent;      // Content/PlanetAnchors
     public Sprite[] planetSprites;       // Bu dünyada kullanılacak gezegenler
-    [Range(0, 20)] public int planetsToPlace = 5;
+    public int planetsToPlace = 12;
     public Vector2 scaleRange = new Vector2(0.8f, 1.4f);
     public bool raycastTarget = false;
 
@@ -84,6 +84,71 @@ public class PlanetAssigner : MonoBehaviour
             (go.transform as RectTransform).localScale = Vector3.one * s;
         }
     }
+
+    public void Rebuild()
+    {
+        if (!anchorsParent || planetSprites == null || planetSprites.Length == 0) return;
+
+        // 1) Doğrudan anchor'ları sabit sırada al
+        var anchors = anchorsParent.Cast<Transform>()
+                                   .Where(t => t.parent == anchorsParent)
+                                   .OrderBy(t => t.name)
+                                   .Select(t => t as RectTransform)
+                                   .ToArray();
+        if (anchors.Length == 0) return;
+
+        // 2) Her anchor'ın altındaki eski gezegenleri temizle
+        foreach (var a in anchors)
+        {
+            for (int i = a.childCount - 1; i >= 0; i--)
+            {
+                var ch = a.GetChild(i);
+                if (ch.name.StartsWith("Planet_", StringComparison.OrdinalIgnoreCase))
+                    Destroy(ch.gameObject);
+            }
+        }
+
+        // 3) Deterministik RNG (dünya başına sabit)
+        int seed = Animator.StringToHash(worldId) ^ unchecked((int)0x9E3779B9);
+        var rng = new System.Random(seed);
+
+        int need = anchors.Length;            // örn. 12
+        int avail = planetSprites.Length;      // atlas’tan gelen sprite sayısı
+
+        // 4) Tekrarsız sıra üret: 0..avail-1'i Fisher-Yates ile karıştır
+        var order = Enumerable.Range(0, avail).ToList();
+        for (int i = avail - 1; i > 0; i--)
+        {
+            int j = rng.Next(i + 1);
+            (order[i], order[j]) = (order[j], order[i]);
+        }
+
+        // 5) Yerleştir: avail >= need → hepsi farklı; aksi durumda kaçınılmaz tekrar
+        for (int i = 0; i < need; i++)
+        {
+            int spriteIdx = (avail >= need) ? order[i] : order[i % avail];
+
+            var go = new GameObject($"Planet_{i:D2}",
+                typeof(RectTransform), typeof(CanvasRenderer), typeof(UnityEngine.UI.Image));
+            go.transform.SetParent(anchors[i], false);
+
+            var img = go.GetComponent<UnityEngine.UI.Image>();
+            img.sprite = planetSprites[spriteIdx];
+            img.raycastTarget = raycastTarget;
+            img.SetNativeSize();
+
+            // deterministik scale
+            float t = (float)rng.NextDouble();
+            float s = Mathf.Lerp(scaleRange.x, scaleRange.y, t);
+            (go.transform as RectTransform).localScale = Vector3.one * s;
+        }
+
+        // İsteğe bağlı: avail < need ise uyarı bırak
+        if (avail < need)
+            Debug.LogWarning($"[PlanetAssigner:{worldId}] planetSprites {avail}, anchor {need}. " +
+                             $"Tümü benzersiz olamaz, bazıları tekrar eder.");
+    }
+
 
     void Save(SaveData data)
     {

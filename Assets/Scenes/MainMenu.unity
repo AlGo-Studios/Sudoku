@@ -204,6 +204,7 @@ GameObject:
   m_Component:
   - component: {fileID: 13748492}
   - component: {fileID: 13748493}
+  - component: {fileID: 13748494}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -276,6 +277,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &13748494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 13748491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &14891626
 GameObject:
   m_ObjectHideFlags: 0
@@ -286,6 +299,7 @@ GameObject:
   m_Component:
   - component: {fileID: 14891627}
   - component: {fileID: 14891628}
+  - component: {fileID: 14891629}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -370,6 +384,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &14891629
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 14891626}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &16432154
 GameObject:
   m_ObjectHideFlags: 0
@@ -478,6 +504,7 @@ RectTransform:
   - {fileID: 1899752768}
   - {fileID: 1036939492}
   - {fileID: 56099477}
+  - {fileID: 1074235006}
   m_Father: {fileID: 804703323}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -497,6 +524,7 @@ GameObject:
   - component: {fileID: 30589416}
   - component: {fileID: 30589415}
   - component: {fileID: 30589414}
+  - component: {fileID: 30589417}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -605,6 +633,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 30589412}
   m_CullTransparentMesh: 1
+--- !u!114 &30589417
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 30589412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &30625062
 GameObject:
   m_ObjectHideFlags: 0
@@ -753,6 +793,7 @@ GameObject:
   - component: {fileID: 37759220}
   - component: {fileID: 37759219}
   - component: {fileID: 37759218}
+  - component: {fileID: 37759221}
   m_Layer: 5
   m_Name: SoundButton
   m_TagString: Untagged
@@ -861,6 +902,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 37759216}
   m_CullTransparentMesh: 1
+--- !u!114 &37759221
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 37759216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &56099476
 GameObject:
   m_ObjectHideFlags: 0
@@ -1086,6 +1139,7 @@ GameObject:
   - component: {fileID: 56621677}
   - component: {fileID: 56621676}
   - component: {fileID: 56621675}
+  - component: {fileID: 56621678}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -1194,6 +1248,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 56621673}
   m_CullTransparentMesh: 1
+--- !u!114 &56621678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 56621673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &64328287
 GameObject:
   m_ObjectHideFlags: 0
@@ -2279,6 +2345,7 @@ GameObject:
   m_Component:
   - component: {fileID: 181370073}
   - component: {fileID: 181370074}
+  - component: {fileID: 181370075}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -2363,6 +2430,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &181370075
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 181370072}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &197765443
 GameObject:
   m_ObjectHideFlags: 0
@@ -2647,6 +2726,7 @@ GameObject:
   - component: {fileID: 239765080}
   - component: {fileID: 239765079}
   - component: {fileID: 239765078}
+  - component: {fileID: 239765081}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -2755,6 +2835,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 239765076}
   m_CullTransparentMesh: 1
+--- !u!114 &239765081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 239765076}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &239836043
 GameObject:
   m_ObjectHideFlags: 0
@@ -2966,6 +3058,113 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 244136967}
   m_CullTransparentMesh: 1
+--- !u!1 &248228945
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 248228946}
+  - component: {fileID: 248228949}
+  - component: {fileID: 248228948}
+  - component: {fileID: 248228947}
+  m_Layer: 5
+  m_Name: Scroll View
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &248228946
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248228945}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1475925455}
+  m_Father: {fileID: 1809529910}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.000045776, y: -160}
+  m_SizeDelta: {x: 1000, y: 1630}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &248228947
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248228945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aa08ab6e0800fa44ae55d278d1423e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ScrollRect
+  m_Content: {fileID: 809337122}
+  m_Horizontal: 0
+  m_Vertical: 1
+  m_MovementType: 1
+  m_Elasticity: 0.1
+  m_Inertia: 1
+  m_DecelerationRate: 0.135
+  m_ScrollSensitivity: 1
+  m_Viewport: {fileID: 1475925455}
+  m_HorizontalScrollbar: {fileID: 0}
+  m_VerticalScrollbar: {fileID: 0}
+  m_HorizontalScrollbarVisibility: 2
+  m_VerticalScrollbarVisibility: 2
+  m_HorizontalScrollbarSpacing: -3
+  m_VerticalScrollbarSpacing: -3
+  m_OnValueChanged:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &248228948
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248228945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10907, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &248228949
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 248228945}
+  m_CullTransparentMesh: 1
 --- !u!1 &262356467
 GameObject:
   m_ObjectHideFlags: 0
@@ -3052,6 +3251,7 @@ GameObject:
   - component: {fileID: 263997712}
   - component: {fileID: 263997715}
   - component: {fileID: 263997714}
+  - component: {fileID: 263997716}
   m_Layer: 5
   m_Name: PrizeCoinButton
   m_TagString: Untagged
@@ -3135,6 +3335,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &263997716
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263997711}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &266300635
 GameObject:
   m_ObjectHideFlags: 0
@@ -3353,6 +3565,7 @@ GameObject:
   - component: {fileID: 293882531}
   - component: {fileID: 293882530}
   - component: {fileID: 293882529}
+  - component: {fileID: 293882532}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -3461,6 +3674,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 293882527}
   m_CullTransparentMesh: 1
+--- !u!114 &293882532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 293882527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &332614389
 GameObject:
   m_ObjectHideFlags: 0
@@ -3473,6 +3698,7 @@ GameObject:
   - component: {fileID: 332614393}
   - component: {fileID: 332614392}
   - component: {fileID: 332614391}
+  - component: {fileID: 332614394}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -3581,6 +3807,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 332614389}
   m_CullTransparentMesh: 1
+--- !u!114 &332614394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 332614389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &337222602
 GameObject:
   m_ObjectHideFlags: 0
@@ -4094,6 +4332,7 @@ GameObject:
   - component: {fileID: 391083290}
   - component: {fileID: 391083293}
   - component: {fileID: 391083292}
+  - component: {fileID: 391083294}
   m_Layer: 5
   m_Name: 500CoinButton
   m_TagString: Untagged
@@ -4176,6 +4415,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &391083294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 391083289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &398021400
 GameObject:
   m_ObjectHideFlags: 0
@@ -4187,6 +4438,7 @@ GameObject:
   - component: {fileID: 398021401}
   - component: {fileID: 398021404}
   - component: {fileID: 398021403}
+  - component: {fileID: 398021405}
   m_Layer: 5
   m_Name: 1200CoinButton
   m_TagString: Untagged
@@ -4269,6 +4521,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &398021405
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 398021400}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &402689965
 GameObject:
   m_ObjectHideFlags: 0
@@ -4361,7 +4625,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &408004040
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5128,6 +5392,7 @@ GameObject:
   - component: {fileID: 452532141}
   - component: {fileID: 452532144}
   - component: {fileID: 452532143}
+  - component: {fileID: 452532145}
   m_Layer: 5
   m_Name: 2500CoinButton
   m_TagString: Untagged
@@ -5210,6 +5475,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &452532145
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 452532140}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &454933543
 GameObject:
   m_ObjectHideFlags: 0
@@ -5435,6 +5712,7 @@ GameObject:
   m_Component:
   - component: {fileID: 464573075}
   - component: {fileID: 464573076}
+  - component: {fileID: 464573077}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -5519,6 +5797,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &464573077
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 464573074}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &480859149
 GameObject:
   m_ObjectHideFlags: 0
@@ -5530,6 +5820,7 @@ GameObject:
   - component: {fileID: 480859150}
   - component: {fileID: 480859153}
   - component: {fileID: 480859152}
+  - component: {fileID: 480859154}
   m_Layer: 5
   m_Name: 5000CoinButton
   m_TagString: Untagged
@@ -5612,6 +5903,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &480859154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 480859149}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &482345556
 GameObject:
   m_ObjectHideFlags: 0
@@ -5758,6 +6061,7 @@ GameObject:
   m_Component:
   - component: {fileID: 487915359}
   - component: {fileID: 487915360}
+  - component: {fileID: 487915361}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -5842,6 +6146,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &487915361
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 487915358}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &512132852
 GameObject:
   m_ObjectHideFlags: 0
@@ -5899,8 +6215,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0130lerledik\xE7e zorluk artacakt\u0131r.\nHadi ba\u015Flang\u0131\xE7
-    noktan\u0131 se\xE7."
+  m_text: The difficulty will increase as you progress. Let's choose your starting
+    point.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
   m_sharedMaterial: {fileID: -7523812369735629101, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
@@ -5927,7 +6243,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 60
+  m_fontSize: 45.45
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -6128,158 +6444,6 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 525901791}
-  m_CullTransparentMesh: 1
---- !u!1 &527647967
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 527647968}
-  - component: {fileID: 527647970}
-  - component: {fileID: 527647969}
-  m_Layer: 5
-  m_Name: PrivacyText
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &527647968
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 527647967}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1809529910}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -175}
-  m_SizeDelta: {x: 1000, y: 1600}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &527647969
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 527647967}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy
-    nibh euismod tincidunt ut Lorem ipsum dolor sit amet, consectetuer adipiscing
-    elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam
-    erat volutpat.Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam
-    nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat.Lorem
-    ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
-    tincidunt ut laoreet dolore magna aliquam erat volutpat.Lorem ipsum dolor sit
-    amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut
-    laoreet dolore magna aliquam erat volutpat.Lorem ipsum dolor sit amet, consectetuer
-    adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna
-    aliquam erat volutpat.Lorem ipsum dolor sit amet, consectetuer adipiscing elit,
-    sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat
-    volutpat.laoreet dolore magna aliquam erat volutpat.Lorem ipsum dolor sit amet,
-    consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet
-    dolore magna aliquam erat volutpat.Lorem ipsum dolor sit amet, consectetuer adipiscing
-    elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam
-    erat volutpat.
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
-  m_sharedMaterial: {fileID: -7523812369735629101, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4291426551
-  m_fontColor: {r: 0.96862745, g: 0.972549, b: 0.7882353, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 1
-  m_VerticalAlignment: 256
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &527647970
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 527647967}
   m_CullTransparentMesh: 1
 --- !u!1 &553738675
 GameObject:
@@ -6779,6 +6943,7 @@ GameObject:
   m_Component:
   - component: {fileID: 573754041}
   - component: {fileID: 573754042}
+  - component: {fileID: 573754043}
   m_Layer: 5
   m_Name: PlayButton
   m_TagString: Untagged
@@ -6851,6 +7016,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &573754043
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573754040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &589661424
 GameObject:
   m_ObjectHideFlags: 0
@@ -7509,6 +7686,7 @@ GameObject:
   m_Component:
   - component: {fileID: 642266460}
   - component: {fileID: 642266461}
+  - component: {fileID: 642266462}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -7593,6 +7771,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &642266462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 642266459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &642859293
 GameObject:
   m_ObjectHideFlags: 0
@@ -8546,6 +8736,7 @@ GameObject:
   - component: {fileID: 733462996}
   - component: {fileID: 733462995}
   - component: {fileID: 733462994}
+  - component: {fileID: 733462997}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -8654,6 +8845,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 733462992}
   m_CullTransparentMesh: 1
+--- !u!114 &733462997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733462992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &733633665
 GameObject:
   m_ObjectHideFlags: 0
@@ -9306,7 +9509,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &793925579
 RectTransform:
   m_ObjectHideFlags: 0
@@ -9518,6 +9721,7 @@ GameObject:
   m_Component:
   - component: {fileID: 804229468}
   - component: {fileID: 804229469}
+  - component: {fileID: 804229470}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -9602,6 +9806,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &804229470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 804229467}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &804703322
 GameObject:
   m_ObjectHideFlags: 0
@@ -9643,6 +9859,42 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -201.6}
   m_SizeDelta: {x: 1000, y: 1600}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &809337121
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 809337122}
+  m_Layer: 5
+  m_Name: Content
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &809337122
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 809337121}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1547584717}
+  m_Father: {fileID: 1475925455}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 14150}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1 &822124173
 GameObject:
   m_ObjectHideFlags: 0
@@ -10190,6 +10442,7 @@ GameObject:
   - component: {fileID: 848154505}
   - component: {fileID: 848154504}
   - component: {fileID: 848154503}
+  - component: {fileID: 848154506}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -10298,6 +10551,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 848154501}
   m_CullTransparentMesh: 1
+--- !u!114 &848154506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 848154501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &849517490
 GameObject:
   m_ObjectHideFlags: 0
@@ -11293,6 +11558,7 @@ MonoBehaviour:
   languageDropdown: {fileID: 56099476}
   languageRowClosedRoot: {fileID: 1899752767}
   languageOutsideBlocker: {fileID: 1036939493}
+  languageHeaderCloseButton: {fileID: 1074235007}
   soundButton: {fileID: 37759218}
   musicButton: {fileID: 1042802285}
   onSprite: {fileID: 1948293702237430227, guid: b50cd9257b70d43c9a54e0365dabc094, type: 3}
@@ -12250,6 +12516,7 @@ GameObject:
   - component: {fileID: 1036939495}
   - component: {fileID: 1036939494}
   - component: {fileID: 1036939493}
+  - component: {fileID: 1036939496}
   m_Layer: 5
   m_Name: HiddenButton
   m_TagString: Untagged
@@ -12358,6 +12625,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1036939491}
   m_CullTransparentMesh: 1
+--- !u!114 &1036939496
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1036939491}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1038888348
 GameObject:
   m_ObjectHideFlags: 0
@@ -12436,6 +12715,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1041260659}
   - component: {fileID: 1041260660}
+  - component: {fileID: 1041260661}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -12520,6 +12800,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1041260661
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1041260658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1042802283
 GameObject:
   m_ObjectHideFlags: 0
@@ -12532,6 +12824,7 @@ GameObject:
   - component: {fileID: 1042802287}
   - component: {fileID: 1042802286}
   - component: {fileID: 1042802285}
+  - component: {fileID: 1042802288}
   m_Layer: 5
   m_Name: MusicButton
   m_TagString: Untagged
@@ -12640,6 +12933,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1042802283}
   m_CullTransparentMesh: 1
+--- !u!114 &1042802288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1042802283}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1048838975
 GameObject:
   m_ObjectHideFlags: 0
@@ -12776,6 +13081,139 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1048838975}
   m_CullTransparentMesh: 1
+--- !u!1 &1074235005
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1074235006}
+  - component: {fileID: 1074235009}
+  - component: {fileID: 1074235008}
+  - component: {fileID: 1074235007}
+  - component: {fileID: 1074235010}
+  m_Layer: 5
+  m_Name: LanguageClosePanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1074235006
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074235005}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 25856834}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 305.25, y: 7.4}
+  m_SizeDelta: {x: 289.5, y: 85.3}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1074235007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074235005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1074235008}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &1074235008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074235005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1074235009
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074235005}
+  m_CullTransparentMesh: 1
+--- !u!114 &1074235010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074235005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1091110747
 GameObject:
   m_ObjectHideFlags: 0
@@ -12922,6 +13360,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1099124496}
   - component: {fileID: 1099124497}
+  - component: {fileID: 1099124498}
   m_Layer: 5
   m_Name: LeaderBoardButton
   m_TagString: Untagged
@@ -12994,6 +13433,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1099124498
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1099124495}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1111768734
 GameObject:
   m_ObjectHideFlags: 0
@@ -13304,6 +13755,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1177151151}
   - component: {fileID: 1177151152}
+  - component: {fileID: 1177151153}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -13388,6 +13840,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1177151153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1177151150}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1186298297
 GameObject:
   m_ObjectHideFlags: 0
@@ -13445,7 +13909,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: OYNA
+  m_text: PLAY
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 80f0716472aec48979da91665a7a2081, type: 2}
   m_sharedMaterial: {fileID: 851645585079260003, guid: 80f0716472aec48979da91665a7a2081, type: 2}
@@ -14121,6 +14585,7 @@ GameObject:
   - component: {fileID: 1287603780}
   - component: {fileID: 1287603779}
   - component: {fileID: 1287603778}
+  - component: {fileID: 1287603781}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -14229,6 +14694,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1287603776}
   m_CullTransparentMesh: 1
+--- !u!114 &1287603781
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1287603776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1301506609
 GameObject:
   m_ObjectHideFlags: 0
@@ -14247,7 +14724,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1301506610
 RectTransform:
   m_ObjectHideFlags: 0
@@ -14495,7 +14972,6 @@ MonoBehaviour:
   m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
   m_RequiresDepthTexture: 0
   m_RequiresColorTexture: 0
-  m_Version: 2
   m_TaaSettings:
     m_Quality: 3
     m_FrameInfluence: 0.1
@@ -14503,6 +14979,7 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1 &1318216344
 GameObject:
   m_ObjectHideFlags: 0
@@ -14885,6 +15362,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1352980525}
   - component: {fileID: 1352980526}
+  - component: {fileID: 1352980527}
   m_Layer: 5
   m_Name: GooglePlayGames
   m_TagString: Untagged
@@ -14957,6 +15435,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1352980527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1352980524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1355920449
 GameObject:
   m_ObjectHideFlags: 0
@@ -15180,6 +15670,7 @@ GameObject:
   - component: {fileID: 1361677486}
   - component: {fileID: 1361677485}
   - component: {fileID: 1361677484}
+  - component: {fileID: 1361677487}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -15288,6 +15779,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1361677482}
   m_CullTransparentMesh: 1
+--- !u!114 &1361677487
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1361677482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1362740561
 GameObject:
   m_ObjectHideFlags: 0
@@ -15529,6 +16032,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1386228661}
   - component: {fileID: 1386228662}
+  - component: {fileID: 1386228663}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -15613,6 +16117,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1386228663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1386228660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1387263178
 GameObject:
   m_ObjectHideFlags: 0
@@ -15623,6 +16139,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1387263179}
   - component: {fileID: 1387263180}
+  - component: {fileID: 1387263181}
   m_Layer: 5
   m_Name: Info
   m_TagString: Untagged
@@ -15696,6 +16213,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1387263181
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1387263178}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1389763137
 GameObject:
   m_ObjectHideFlags: 0
@@ -16053,6 +16582,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1456387396}
   - component: {fileID: 1456387397}
+  - component: {fileID: 1456387398}
   m_Layer: 5
   m_Name: TechniquesButton
   m_TagString: Untagged
@@ -16126,6 +16656,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1456387398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1456387395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1459606417
 GameObject:
   m_ObjectHideFlags: 0
@@ -16267,6 +16809,96 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1459606417}
+  m_CullTransparentMesh: 1
+--- !u!1 &1475925454
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1475925455}
+  - component: {fileID: 1475925458}
+  - component: {fileID: 1475925457}
+  - component: {fileID: 1475925456}
+  m_Layer: 5
+  m_Name: Viewport
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1475925455
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475925454}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 809337122}
+  m_Father: {fileID: 248228946}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0.000061035, y: 0}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &1475925456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475925454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 31a19414c41e5ae4aae2af33fee712f6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Mask
+  m_ShowMaskGraphic: 0
+--- !u!114 &1475925457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475925454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10917, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 1
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1475925458
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1475925454}
   m_CullTransparentMesh: 1
 --- !u!1 &1492657671
 GameObject:
@@ -16414,6 +17046,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1504910462}
   - component: {fileID: 1504910463}
+  - component: {fileID: 1504910464}
   m_Layer: 5
   m_Name: PrivacyPolicy
   m_TagString: Untagged
@@ -16487,6 +17120,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1504910464
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1504910461}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1514241872
 GameObject:
   m_ObjectHideFlags: 0
@@ -16772,6 +17417,419 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1534571278}
+  m_CullTransparentMesh: 1
+--- !u!1 &1547584716
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1547584717}
+  - component: {fileID: 1547584719}
+  - component: {fileID: 1547584718}
+  m_Layer: 5
+  m_Name: Text (TMP)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1547584717
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547584716}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 809337122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1000, y: 1630}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!114 &1547584718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547584716}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: "\xC7EREZLERE DA\u0130R AYDINLATMA METN\u0130\n\nBu metin, 6698 say\u0131l\u0131
+    Ki\u015Fisel Verilerin Korunmas\u0131 Kanunu\u2019nun (Kanun) 10\u2019uncu maddesi
+    ile Ayd\u0131nlatma Y\xFCk\xFCml\xFCl\xFC\u011F\xFCn\xFCn Yerine Getirilmesinde
+    Uyulacak Usul ve Esaslar Hakk\u0131nda Tebli\u011F kapsam\u0131nda veri sorumlusu
+    s\u0131fat\u0131yla Bluee Game Studio taraf\u0131ndan haz\u0131rlanm\u0131\u015Ft\u0131r.\n\nBu
+    \xC7erez Ayd\u0131nlatma Metni\u2019 nin amac\u0131, internet sitemizde kullan\u0131lan
+    \xE7erezlerin cihaz\u0131n\u0131za yerle\u015Ftirilmesi arac\u0131l\u0131\u011F\u0131yla
+    otomatik yolla elde edilen ki\u015Fisel verilerin i\u015Flenmesine ili\u015Fkin
+    olarak, hangi ama\xE7larla hangi t\xFCr \xE7erezleri kulland\u0131\u011F\u0131m\u0131z,
+    hukuki sebebi ve haklar\u0131n\u0131z hakk\u0131nda sizlere bilgi vermektir.\n\n\u0130nternet
+    sitemizde yaln\u0131zca hizmetin sa\u011Flanmas\u0131 i\xE7in kesinlikle gerekli
+    olarak birinci taraf oturum ve kal\u0131c\u0131 \xE7erezler kullan\u0131lmaktad\u0131r.\n\n\xC7erez
+    \xC7e\u015Fitleri\n\nKullan\u0131m s\xFCresine g\xF6re \xE7erez \xE7e\u015Fitleri:
+    Oturum \xE7erezi, oturumun s\xFCreklili\u011Finin sa\u011Flanmas\u0131 amac\u0131yla
+    kullan\u0131lmakta olup kullan\u0131c\u0131 taray\u0131c\u0131s\u0131n\u0131
+    kapatt\u0131\u011F\u0131nda bu \xE7erezler de silinmektedir.\n\nKal\u0131c\u0131
+    \xE7erez ise internet taray\u0131c\u0131s\u0131 kapat\u0131ld\u0131\u011F\u0131
+    zaman silinmemekte ve belirli bir tarihte veya belirli bir s\xFCre sonra kendili\u011Finden
+    silinmektedir. Bu \xE7er\xE7evede, internet sitemizde kullan\u0131m s\xFCrelerine
+    g\xF6re oturum ve kal\u0131c\u0131 \xE7erezler kullan\u0131lmaktad\u0131r.\n\nBirinci
+    taraf ve \xFC\xE7\xFCnc\xFC taraf \xE7erezler: Birinci taraf \xE7erezler, do\u011Frudan
+    kullan\u0131c\u0131n\u0131n ziyaret etti\u011Fi internet sitesi yani taray\u0131c\u0131n\u0131n
+    adres \xE7ubu\u011Funda g\xF6sterilen adres taraf\u0131ndan yerle\u015Ftirilmektedir.
+    \xDC\xE7\xFCnc\xFC taraf \xE7erezlerse, kullan\u0131c\u0131n\u0131n ziyaret etti\u011Fi
+    adres d\u0131\u015F\u0131nda farkl\u0131 bir etki alan\u0131 taraf\u0131ndan
+    yerle\u015Ftirilmektedir. Bu \xE7er\xE7evede, internet sitemizde yaln\u0131zca
+    birinci taraf \xE7erez kullan\u0131lmaktad\u0131r.\n\nKullan\u0131m Ama\xE7lar\u0131na
+    G\xF6re \xC7erez \xC7e\u015Fitleri\n\n\xC7erezler kullan\u0131m ama\xE7lar\u0131na
+    g\xF6re kesinlikle gerekli, i\u015Flevsel veya reklam/pazarlama gibi ama\xE7larla
+    kullan\u0131labilmektedir. Bu \xE7er\xE7evede, internet sitemizde a\xE7\u0131k\xE7a
+    talep etmi\u015F oldu\u011Funuz bilgi toplum hizmetlerinin sunulabilmesi i\xE7in
+    kesinlikle gerekli \xE7erezler kullan\u0131lmaktad\u0131r. Bu kapsamda,\n\nA)
+    \u0130nternet sayfas\u0131nda internet sayfas\u0131na, sonradan gelen isteklerin
+    g\xFCvenilir olup olmad\u0131\u011F\u0131n\u0131 anlamak amac\u0131yla cookiesession1
+    isimli birinci taraf kal\u0131c\u0131 \xE7erezini (bir y\u0131l saklanmaktad\u0131r),\nB)
+    Ziyaret\xE7ilerin web sayfas\u0131n\u0131 hangi dilde g\xF6r\xFCnt\xFCledi\u011Fi
+    tespit edebilmek amac\u0131yla NET_SessionId isimli birinci taraf oturum \xE7erezini,\nC)
+    \xC7erez ayd\u0131nlatma metninin okundu\u011Funun teyidi amac\u0131yla cookiepolicy_status
+    isimli birinci taraf kal\u0131c\u0131 \xE7erezini (bir y\u0131l saklanmaktad\u0131r.)\nIP
+    bilgilerinizle ili\u015Fkilendirmek suretiyle ki\u015Fisel verileriniz i\u015Flenmektedir.
+    S\xF6z konusu ki\u015Fisel verileriniz ba\u015Fka veri sorumlular\u0131na aktar\u0131lmamaktad\u0131r.\n\nS\xF6z
+    konusu \xE7erezler yoluyla ki\u015Fisel verilerin i\u015Flenmesinde 6698 say\u0131l\u0131
+    Ki\u015Fisel Verilerin Korunmas\u0131 Kanunu\u2019nun 5\u2019inci maddesinin
+    ikinci f\u0131kras\u0131n\u0131n (f) bendi uyar\u0131nca \u201C\u0130lgili ki\u015Finin
+    temel hak ve \xF6zg\xFCrl\xFCklerine zarar vermemek kayd\u0131yla veri sorumlusunun
+    me\u015Fru menfaatleri i\xE7in veri i\u015Flenmesinin zorunlu olmas\u0131\u201D
+    i\u015Fleme \u015Fart\u0131na dayan\u0131lmaktad\u0131r.\n\n6698 say\u0131l\u0131
+    Kanun\u2019un \u201Cilgili ki\u015Finin haklar\u0131n\u0131 d\xFCzenleyen\u201D
+    11\u2019inci maddesi kapsam\u0131ndaki taleplerinizi, Veri Sorumlusuna Ba\u015Fvuru
+    Usul ve Esaslar\u0131 Hakk\u0131nda Tebli\u011F\u2019e g\xF6re Ki\u015Fisel Verileri
+    Koruma Kurumuna iletebilirsiniz.\n\n\n\n\nK\u0130\u015E\u0130SEL VER\u0130LER\u0130N
+    ELDE ED\u0130LMES\u0130, \u0130\u015ELENMES\u0130 VE KORUNMASINA Y\xD6NEL\u0130K
+    B\u0130LG\u0130LEND\u0130RME FORMU\n\nBluee Game Studio olarak ki\u015Fisel verilerinizin
+    g\xFCvenli\u011Fine b\xFCy\xFCk \xF6nem vermekteyiz. Bu sorumlulu\u011Fumuzun
+    bilinciyle 6698 Say\u0131l\u0131 Ki\u015Fisel Verilerin Korunmas\u0131 Kanunu
+    (\u201CKVK Kanunu\u201D) kapsam\u0131nda Veri Sorumlusu s\u0131fat\u0131yla,
+    ki\u015Fisel verileriniz, yaln\u0131zca a\u015Fa\u011F\u0131da a\xE7\u0131klanan
+    ama\xE7 ve kapsam d\xE2hilinde, 6698 say\u0131l\u0131 Ki\u015Fisel Verilerin
+    Korunmas\u0131 Kanunu ve \xC7al\u0131\u015Fma Ve Sosyal G\xFCvenlik Bakanl\u0131\u011F\u0131
+    d\xFCzenlemeleri ve ilgili di\u011Fer sair mevzuata uygun olarak i\u015Flenebilecektir.\n\n\u0130\u015Flenen
+    Ki\u015Fisel Veriler;\n\u0130sabet Yay\u0131nlar\u0131 taraf\u0131ndan i\u015Flenen
+    ki\u015Fisel verileriniz yap\u0131lan e\u011Fitim ve k\xFClt\xFCr faaliyetlerine
+    ba\u011Fl\u0131 olarak \xE7a\u011Fr\u0131 merkezi, internet sitesi, online hizmetler
+    ve benzeri vas\u0131talarla s\xF6zl\xFC, yaz\u0131l\u0131 yada elektronik olarak
+    toplanmaktad\u0131r. Ayr\u0131ca \u0130sabet Yay\u0131nlar\u0131\u2019n\u0131n
+    d\xFCzenledi\u011Fi e\u011Fitim, seminer veya organizasyonlara kat\u0131ld\u0131\u011F\u0131n\u0131zda
+    da ki\u015Fisel verileriniz toplanabilmektedir. Ki\u015Fisel verileriniz \u0130sabet
+    Yay\u0131nlar\u0131 taraf\u0131ndan a\u015Fa\u011F\u0131da yer alanlar d\xE2hil
+    ve bunlarla s\u0131n\u0131rl\u0131 olmaks\u0131z\u0131n bu maddede belirtilen
+    ama\xE7lar ile ba\u011Flant\u0131l\u0131 ve \xF6l\xE7\xFCl\xFC \u015Fekilde i\u015Flenebilmektedir:\n\nKi\u015Fisel
+    verileriniz: ad, soyad, adres, telefon numaras\u0131, elektronik posta adresi
+    ve sair ileti\u015Fim verilerinizi, m\xFC\u015Fteri temsilcileri taraf\u0131ndan
+    \xE7a\u011Fr\u0131 merkezi standartlar\u0131 gere\u011Fi tutulan sesli g\xF6r\xFC\u015Fme
+    kay\u0131tlar\u0131 ile elektronik posta, mektup ve/veya sair vas\u0131talar
+    arac\u0131l\u0131\u011F\u0131 ile taraf\u0131m\u0131zla ileti\u015Fime ge\xE7ti\u011Finizde
+    elde edilen ki\u015Fisel verilerinizi; anket, te\u015Fekk\xFCr, \u015Fik\xE2yet
+    mektuplar\u0131, memnuniyet sonu\xE7lar\u0131 gibi bildirimlerinizi; otopark\u0131
+    kullanman\u0131z halinde ara\xE7 plaka bilginizi, \u015Firketimizde mevzuat gere\u011Fi,
+    ortak alanlarda s\xFCrekli kay\u0131t halinde olan kamera kay\u0131tlar\u0131ndan
+    elde edilen g\xF6r\xFCnt\xFClerinizi \u0130sabet Yay\u0131nlar\u0131\u2019na
+    ait t\xFCm web siteleri ve online hizmetler arac\u0131l\u0131\u011F\u0131yla
+    g\xF6nderdi\u011Finiz, i\u015F ba\u015Fvurusunda bulunman\u0131z halinde bu hususta
+    temin edilen \xF6zge\xE7mi\u015F d\xE2hil sair ki\u015Fisel verileriniz ile hizmet
+    akdiniz ile ilgili her t\xFCrl\xFC ki\u015Fisel verilerinizi kapsamakta olup
+    bilgi@isabet.com.tr taraf\u0131ndan 2. Maddede belirtilen ama\xE7lar ile ba\u011Flant\u0131l\u0131
+    ve \xF6l\xE7\xFCl\xFC \u015Fekilde i\u015Flenebilmekte ve 3. Maddede belirtilen
+    ki\u015Fi, kurum ve kurulu\u015Flara aktar\u0131labilmektedir.\n\n\u0130\u015Fleme
+    Ama\xE7lar\u0131;\n\nKi\u015Fisel verileriniz, Veri taban\u0131 olu\u015Fturarak,
+    listeleme, raporlama, do\u011Frulama, analiz ve de\u011Ferlendirmeler yapmak,
+    istatistiki bilgiler \xFCretmek ve gerekti\u011Finde bunlar\u0131 i\u015Fin uzmanlar\u0131
+    ile payla\u015Fmak, kurumumuz hakk\u0131nda bilgilendirme amac\u0131yla do\u011Frudan
+    bizimle payla\u015Fm\u0131\u015F oldu\u011Funuz ileti\u015Fim kanallar\u0131
+    \xFCzerinden sizinle irtibat kurmak, kurumumuza personel al\u0131m\u0131 i\xE7in
+    gerekli olan s\xFCre\xE7lerde kullanmak ve ihtiya\xE7 duyuldu\u011Funda sizinle
+    irtibat kurmak, ileti\u015Fim alan\u0131nda \u015Firketimizle ilgili haber, geli\u015Fme
+    ve bilgilendirme ama\xE7l\u0131 dijital ve bas\u0131l\u0131 ortamlarda kullanmak
+    \xFCzere ara\u015Ft\u0131rma ve benzeri ama\xE7larla i\u015Flenebilecektir.\n\nKi\u015Fisel
+    Verilerin Aktar\u0131m\u0131;\nKVK Kanunu ve ilgili mevzuat uyar\u0131nca uygun
+    g\xFCvenlik d\xFCzeyini temin etmeye y\xF6nelik gerekli her t\xFCrl\xFC teknik
+    ve idari tedbirlerin al\u0131nmas\u0131n\u0131 sa\u011Flayarak, ki\u015Fisel
+    verilerinizi 2. B\xF6l\xFCm\u2019de yer alan ama\xE7lar do\u011Frultusunda; 6698
+    Say\u0131l\u0131 Ki\u015Fisel Verilerin Korunmas\u0131 Kanunu ve ilgili di\u011Fer
+    mevzuat h\xFCk\xFCmlerinin izin verdi\u011Fi ki\u015Fi/kurum ve/veya kurulu\u015Flar;
+    \xF6zel sigorta \u015Firketleri, bankalar, sand\u0131klar, vak\u0131flar; do\u011Frudan/dolayl\u0131
+    yurti\xE7i/yurtd\u0131\u015F\u0131 hissedarlar\u0131m\u0131z, ba\u011Fl\u0131
+    ortakl\u0131klar\u0131m\u0131z ve/veya i\u015Ftiraklerimiz; grup \u015Firketlerimiz;
+    denet\xE7iler; dan\u0131\u015Fmanlar; i\u015F ortaklar\u0131; faaliyetlerimizi
+    y\xFCr\xFCtmek \xFCzere s\xF6zle\u015Fmesel olarak hizmet ald\u0131\u011F\u0131m\u0131z
+    ve/veya hizmet verdi\u011Fimiz, i\u015Fbirli\u011Fi yapt\u0131\u011F\u0131m\u0131z,
+    yurt i\xE7i/yurt d\u0131\u015F\u0131 kurulu\u015Flar ile di\u011Fer ger\xE7ek
+    ve/veya t\xFCzel \xFC\xE7\xFCnc\xFC ki\u015Filere aktarabiliriz.\n\nKi\u015Fisel
+    Veri Toplaman\u0131n Y\xF6ntemi ve Hukuki Sebebi;\nKi\u015Fisel verileriniz;
+    2. b\xF6l\xFCmde belirtilen ama\xE7larla; \u0130sabet Yay\u0131nlar\u0131 b\xFCnyesinde
+    yer alan i\u015Fyerlerine geli\u015Finiz esnas\u0131nda ve/veya \xF6ncesinde
+    ve/veya sonras\u0131nda; s\xF6zl\xFC, yaz\u0131l\u0131, g\xF6rsel ya da elektronik
+    ortamda, telefon, sms, mms vb. telekom\xFCnikasyon ileti\u015Fim vas\u0131talar\u0131yla,
+    Sosyal G\xFCvenlik Kurumu sistemi \xFCzerinden online olarak, \xF6zel sigorta
+    \u015Firketinden yararlanma halinde payla\u015F\u0131lan kay\u0131tlardan, kendinizin
+    iletmesi halinde, g\xF6nderdi\u011Finiz e-postalar, \xE7a\u011Fr\u0131 merkezi
+    arama kay\u0131tlar\u0131, internet sitesi, s\xF6zl\xFC, bas\u0131l\u0131 ve
+    benzeri kanallar arac\u0131l\u0131\u011F\u0131yla toplanmakta ve fiziki ve dijital
+    ortamda saklanmaktad\u0131r.\n\nKi\u015Fisel verilerinizin, KVK Kanunu md. 7/f.1.\u2019e
+    g\xF6re i\u015Flenmesini gerektiren ama\xE7 ortadan kalkt\u0131\u011F\u0131nda
+    ve/veya mevzuat uyar\u0131nca verilerinizi i\u015Flememiz i\xE7in zorunlu k\u0131l\u0131nd\u0131\u011F\u0131m\u0131z
+    zamana\u015F\u0131m\u0131/saklama s\xFCreleri doldu\u011Funda, Ki\u015Fisel verileriniz
+    silinecek, yok edilecek veya anonim hale getirilecektir.\n\nKi\u015Fisel Verilerin
+    Korunmas\u0131na Y\xF6nelik Haklar\u0131n\u0131z;\nKi\u015Fisel verilerinizin
+    \u0130sabet Yay\u0131nlar\u0131 Veri Sorumlusu s\u0131fat\u0131 ile i\u015Flendi\u011Fi
+    \xF6l\xE7\xFCde KVK Kanunu\u2019nun 11. maddesi gere\u011Fi, a\u015Fa\u011F\u0131da
+    yer alan \u201CKVK Kanunu Ba\u015Fvuru Formu\u201D doldurularak, hizmet alm\u0131\u015F
+    oldu\u011Funuz \u015Firket adresine elden teslim, noter kanal\u0131yla g\xF6nderim,
+    \u015Fahs\u0131n\u0131za ait g\xFCvenli elektronik imza ile imzalanm\u0131\u015F
+    bir e-posta ile mail atmak suretiyle yahut yine g\xFCvenli elektronik imza ile
+    imzalanm\u0131\u015F bir \u201CWord veya PDF\u201D uzant\u0131l\u0131 dosyay\u0131
+    blueegamestudio@gmail.com adresine e-posta ile g\xF6ndererek herhangi bir ki\u015Fisel
+    verilerinizin i\u015Flenip i\u015Flenmedi\u011Fini \xF6\u011Frenme, i\u015Flenme
+    faaliyetlerine ili\u015Fkin olarak bilgi talep etme, i\u015Flenme ama\xE7lar\u0131n\u0131
+    \xF6\u011Frenme, yurt i\xE7inde veya yurt d\u0131\u015F\u0131nda \xFC\xE7\xFCnc\xFC
+    ki\u015Fi/kurum ve/veya kurulu\u015Fa aktar\u0131lm\u0131\u015F olmas\u0131 durumunda
+    bu ki\u015Fileri/kurum ve/veya kurulu\u015Flar\u0131 \xF6\u011Frenme, eksik veya
+    yanl\u0131\u015F i\u015Flenmi\u015F olmas\u0131 halinde bunlar\u0131n d\xFCzeltilmesini/g\xFCncellenmesini
+    isteme, i\u015Flenmesini gerektiren sebeplerin ortadan kalkmas\u0131 veya \u0130sabet
+    Yay\u0131nlar\u0131\u2019n\u0131n s\xF6z konusu verileri i\u015Fleyebilmek i\xE7in
+    hukuki dayana\u011F\u0131 veya me\u015Fru menfaatinin bulunmamas\u0131 halinde
+    ki\u015Fisel verilerinizin silinmesini veya yok edilmesini isteme, otomatik sistemler
+    vas\u0131tas\u0131yla i\u015Flenmesi sonucu ortaya \xE7\u0131kabilecek aleyhte
+    sonu\xE7lara itiraz etme, kanuna ayk\u0131r\u0131 bir \u015Fekilde i\u015Flenmesi
+    sebebiyle zarara u\u011Framan\u0131z halinde bu zarar\u0131n tazmin edilmesini
+    isteme hakk\u0131na sahipsiniz.\n\n KVK Kanunu uyar\u0131nca Ki\u015Fisel Verilerin
+    A\xE7\u0131k R\u0131za Olmaks\u0131z\u0131n \u0130\u015Fleyebilece\u011Fi Haller;\n\nKVK
+    Kanunu\u2019nun 5. maddesi uyar\u0131nca, a\u015Fa\u011F\u0131daki hallerde a\xE7\u0131k
+    r\u0131zan\u0131z aranmaks\u0131z\u0131n a\u015Fa\u011F\u0131da belirtilen Ki\u015Fisel
+    verileriniz i\u015Flenebilir:\n\nKanunlarda a\xE7\u0131k\xE7a \xF6ng\xF6r\xFClen
+    hallerde,\nFiili imk\xE2ns\u0131zl\u0131k nedeniyle veri sahibi olarak r\u0131zan\u0131z\u0131
+    a\xE7\u0131klayamayacak durumda olman\u0131z veya r\u0131zan\u0131za hukuki ge\xE7erlilik
+    tan\u0131nmayan hallerde kendinizin ya da bir ba\u015Fkas\u0131n\u0131n hayat\u0131
+    veya beden b\xFCt\xFCnl\xFC\u011F\xFCn\xFCn korunmas\u0131 i\xE7in ki\u015Fisel
+    verinizin i\u015Flenmesinin zorunlu olmas\u0131,\nBir s\xF6zle\u015Fmenin kurulmas\u0131
+    veya ifas\u0131yla do\u011Frudan do\u011Fruya ilgili olmas\u0131 kayd\u0131yla,
+    s\xF6zle\u015Fmenin taraflar\u0131na ait ki\u015Fisel verilerinizin i\u015Flenmesinin
+    gerekli olmas\u0131,\nBir hukuki y\xFCk\xFCml\xFCl\xFC\u011F\xFCn yerine getirilebilmesi
+    i\xE7in zorunlu olmas\u0131,\nKi\u015Fisel verilerinizin taraf\u0131n\u0131zca
+    alenile\u015Ftirilmi\u015F olmas\u0131,\nBir hakk\u0131n tesisi, kullan\u0131lmas\u0131
+    veya korunmas\u0131 i\xE7in veri i\u015Flemenin zorunlu olmas\u0131,\nSahip oldu\u011Funuz
+    temel hak ve \xF6zg\xFCrl\xFCklerinize zarar vermemek kayd\u0131yla, Bluee Game
+    Studio'nun me\u015Fru menfaatleri i\xE7in veri i\u015Flenmesinin zorunlu olmas\u0131.\nVeri
+    G\xFCvenli\u011Fi;\nBluee Game Studio ki\u015Fisel verilerinizi bilgi g\xFCvenli\u011Fi
+    standartlar\u0131 ve prosed\xFCrleri gere\u011Fince al\u0131nmas\u0131 gereken
+    t\xFCm teknik ve idari g\xFCvenlik kontrollerine tam uygunlukla ve muhtemel risklere
+    kar\u015F\u0131 uygun bir d\xFCzeyde korumaktad\u0131r.\n\n\u0130\u015Flenen
+    Ki\u015Fisel Veriler;\nBluee Game Studio taraf\u0131ndan i\u015Flenen ki\u015Fisel
+    verileriniz yap\u0131lan e\u011Fitim ve k\xFClt\xFCr faaliyetlerine ba\u011Fl\u0131
+    olarak \xE7a\u011Fr\u0131 merkezi, internet sitesi, online hizmetler ve benzeri
+    vas\u0131talarla s\xF6zl\xFC, yaz\u0131l\u0131 yada elektronik olarak toplanmaktad\u0131r.
+    Ayr\u0131ca Bluee Game Studio'nun yapt\u0131\u011F\u0131 oyunlar\u0131 oynad\u0131\u011F\u0131n\u0131zda
+    da ki\u015Fisel verileriniz toplanabilmektedir. Ki\u015Fisel verileriniz Bluee
+    Game Studio taraf\u0131ndan a\u015Fa\u011F\u0131da yer alanlar d\xE2hil ve bunlarla
+    s\u0131n\u0131rl\u0131 olmaks\u0131z\u0131n bu maddede belirtilen ama\xE7lar
+    ile ba\u011Flant\u0131l\u0131 ve \xF6l\xE7\xFCl\xFC \u015Fekilde i\u015Flenebilmektedir:\n\nKi\u015Fisel
+    verileriniz: ad, soyad, adres, telefon numaras\u0131, elektronik posta adresi
+    ve sair ileti\u015Fim verilerinizi, m\xFC\u015Fteri temsilcileri taraf\u0131ndan
+    \xE7a\u011Fr\u0131 merkezi standartlar\u0131 gere\u011Fi tutulan sesli g\xF6r\xFC\u015Fme
+    kay\u0131tlar\u0131 ile elektronik posta, mektup ve/veya sair vas\u0131talar
+    arac\u0131l\u0131\u011F\u0131 ile taraf\u0131m\u0131zla ileti\u015Fime ge\xE7ti\u011Finizde
+    elde edilen ki\u015Fisel verilerinizi; anket, te\u015Fekk\xFCr, \u015Fik\xE2yet
+    mektuplar\u0131, memnuniyet sonu\xE7lar\u0131 gibi bildirimlerinizi; otopark\u0131
+    kullanman\u0131z halinde ara\xE7 plaka bilginizi, \u015Firketimizde mevzuat gere\u011Fi,
+    ortak alanlarda s\xFCrekli kay\u0131t halinde olan kamera kay\u0131tlar\u0131ndan
+    elde edilen g\xF6r\xFCnt\xFClerinizi Bluee Game Studio'ya ait t\xFCm web siteleri
+    ve online hizmetler arac\u0131l\u0131\u011F\u0131yla g\xF6nderdi\u011Finiz, i\u015F
+    ba\u015Fvurusunda bulunman\u0131z halinde bu hususta temin edilen \xF6zge\xE7mi\u015F
+    d\xE2hil sair ki\u015Fisel verileriniz ile hizmet akdiniz ile ilgili her t\xFCrl\xFC
+    ki\u015Fisel verilerinizi kapsamakta olup Bluee Game Studio taraf\u0131ndan 2.
+    Maddede belirtilen ama\xE7lar ile ba\u011Flant\u0131l\u0131 ve \xF6l\xE7\xFCl\xFC
+    \u015Fekilde i\u015Flenebilmekte ve 3. Maddede belirtilen ki\u015Fi, kurum ve
+    kurulu\u015Flara aktar\u0131labilmektedir.\n\n\u0130\u015Fleme Ama\xE7lar\u0131;\n\nKi\u015Fisel
+    verileriniz, Veri taban\u0131 olu\u015Fturarak, listeleme, raporlama, do\u011Frulama,
+    analiz ve de\u011Ferlendirmeler yapmak, istatistiki bilgiler \xFCretmek ve gerekti\u011Finde
+    bunlar\u0131 i\u015Fin uzmanlar\u0131 ile payla\u015Fmak, kurumumuz hakk\u0131nda
+    bilgilendirme amac\u0131yla do\u011Frudan bizimle payla\u015Fm\u0131\u015F oldu\u011Funuz
+    ileti\u015Fim kanallar\u0131 \xFCzerinden sizinle irtibat kurmak, kurumumuza
+    personel al\u0131m\u0131 i\xE7in gerekli olan s\xFCre\xE7lerde kullanmak ve ihtiya\xE7
+    duyuldu\u011Funda sizinle irtibat kurmak, ileti\u015Fim alan\u0131nda \u015Firketimizle
+    ilgili haber, geli\u015Fme ve bilgilendirme ama\xE7l\u0131 dijital ve bas\u0131l\u0131
+    ortamlarda kullanmak \xFCzere ara\u015Ft\u0131rma ve benzeri ama\xE7larla i\u015Flenebilecektir.\n\nKi\u015Fisel
+    Verilerin Aktar\u0131m\u0131;\nKVK Kanunu ve ilgili mevzuat uyar\u0131nca uygun
+    g\xFCvenlik d\xFCzeyini temin etmeye y\xF6nelik gerekli her t\xFCrl\xFC teknik
+    ve idari tedbirlerin al\u0131nmas\u0131n\u0131 sa\u011Flayarak, ki\u015Fisel
+    verilerinizi 2. B\xF6l\xFCm\u2019de yer alan ama\xE7lar do\u011Frultusunda; 6698
+    Say\u0131l\u0131 Ki\u015Fisel Verilerin Korunmas\u0131 Kanunu ve ilgili di\u011Fer
+    mevzuat h\xFCk\xFCmlerinin izin verdi\u011Fi ki\u015Fi/kurum ve/veya kurulu\u015Flar;
+    \xF6zel sigorta \u015Firketleri, bankalar, sand\u0131klar, vak\u0131flar; do\u011Frudan/dolayl\u0131
+    yurti\xE7i/yurtd\u0131\u015F\u0131 hissedarlar\u0131m\u0131z, ba\u011Fl\u0131
+    ortakl\u0131klar\u0131m\u0131z ve/veya i\u015Ftiraklerimiz; grup \u015Firketlerimiz;
+    denet\xE7iler; dan\u0131\u015Fmanlar; i\u015F ortaklar\u0131; faaliyetlerimizi
+    y\xFCr\xFCtmek \xFCzere s\xF6zle\u015Fmesel olarak hizmet ald\u0131\u011F\u0131m\u0131z
+    ve/veya hizmet verdi\u011Fimiz, i\u015Fbirli\u011Fi yapt\u0131\u011F\u0131m\u0131z,
+    yurt i\xE7i/yurt d\u0131\u015F\u0131 kurulu\u015Flar ile di\u011Fer ger\xE7ek
+    ve/veya t\xFCzel \xFC\xE7\xFCnc\xFC ki\u015Filere aktarabiliriz.\n\nKi\u015Fisel
+    Veri Toplaman\u0131n Y\xF6ntemi ve Hukuki Sebebi;\nKi\u015Fisel verileriniz;
+    2. B\xF6l\xFCm\u2019de belirtilen ama\xE7larla; Bluee Game Studio b\xFCnyesinde
+    yer alan i\u015Fyerlerine geli\u015Finiz esnas\u0131nda ve/veya \xF6ncesinde
+    ve/veya sonras\u0131nda; s\xF6zl\xFC, yaz\u0131l\u0131, g\xF6rsel ya da elektronik
+    ortamda, telefon, sms, mms vb. telekom\xFCnikasyon ileti\u015Fim vas\u0131talar\u0131yla,
+    Sosyal G\xFCvenlik Kurumu sistemi \xFCzerinden online olarak, \xF6zel sigorta
+    \u015Firketinden yararlanma halinde payla\u015F\u0131lan kay\u0131tlardan, kendinizin
+    iletmesi halinde, g\xF6nderdi\u011Finiz e-postalar, \xE7a\u011Fr\u0131 merkezi
+    arama kay\u0131tlar\u0131, internet sitesi, s\xF6zl\xFC, bas\u0131l\u0131 ve
+    benzeri kanallar arac\u0131l\u0131\u011F\u0131yla toplanmakta ve fiziki ve dijital
+    ortamda saklanmaktad\u0131r.\n\nKi\u015Fisel verilerinizin, KVK Kanunu md. 7/f.1.\u2019e
+    g\xF6re i\u015Flenmesini gerektiren ama\xE7 ortadan kalkt\u0131\u011F\u0131nda
+    ve/veya mevzuat uyar\u0131nca verilerinizi i\u015Flememiz i\xE7in zorunlu k\u0131l\u0131nd\u0131\u011F\u0131m\u0131z
+    zamana\u015F\u0131m\u0131/saklama s\xFCreleri doldu\u011Funda, Ki\u015Fisel verileriniz
+    silinecek, yok edilecek veya anonim hale getirilecektir.\n\nKi\u015Fisel Verilerin
+    Korunmas\u0131na Y\xF6nelik Haklar\u0131n\u0131z;\nKi\u015Fisel verilerinizin
+    Bluee Game Studio Veri Sorumlusu s\u0131fat\u0131 ile i\u015Flendi\u011Fi \xF6l\xE7\xFCde
+    KVK Kanunu\u2019nun 11. maddesi gere\u011Fi, a\u015Fa\u011F\u0131da yer alan
+    \u201CKVK Kanunu Ba\u015Fvuru Formu\u201Dnu doldurup hizmet alm\u0131\u015F oldu\u011Funuz
+    \u015Firket adresine elden teslim ederek, noter kanal\u0131yla g\xF6ndererek,
+    \u015Fahs\u0131n\u0131za ait g\xFCvenli elektronik imza ile imzalanm\u0131\u015F
+    bir e-posta ile mail atarak yahut yine g\xFCvenli elektronik imza ile imzalanm\u0131\u015F
+    bir \u201CWord veya PDF\u201D uzant\u0131l\u0131 dosyay\u0131 blueegamestudio@gmail.com
+    adresine e-posta ile g\xF6ndererek herhangi bir ki\u015Fisel verilerinizin i\u015Flenip
+    i\u015Flenmedi\u011Fini \xF6\u011Frenme, i\u015Flenme faaliyetlerine ili\u015Fkin
+    olarak bilgi talep etme, i\u015Flenme ama\xE7lar\u0131n\u0131 \xF6\u011Frenme,
+    yurt i\xE7inde veya yurt d\u0131\u015F\u0131nda \xFC\xE7\xFCnc\xFC ki\u015Fi/kurum
+    ve/veya kurulu\u015Fa aktar\u0131lm\u0131\u015F olmas\u0131 durumunda bu ki\u015Fileri/kurum
+    ve/veya kurulu\u015Flar\u0131 \xF6\u011Frenme, eksik veya yanl\u0131\u015F i\u015Flenmi\u015F
+    olmas\u0131 halinde bunlar\u0131n d\xFCzeltilmesini/g\xFCncellenmesini isteme,
+    i\u015Flenmesini gerektiren sebeplerin ortadan kalkmas\u0131 veya Bluee Game
+    Studio'nun s\xF6z konusu verileri i\u015Fleyebilmek i\xE7in hukuki dayana\u011F\u0131
+    veya me\u015Fru menfaatinin bulunmamas\u0131 halinde ki\u015Fisel verilerinizin
+    silinmesini veya yok edilmesini isteme, otomatik sistemler vas\u0131tas\u0131yla
+    i\u015Flenmesi sonucu ortaya \xE7\u0131kabilecek aleyhte sonu\xE7lara itiraz
+    etme, kanuna ayk\u0131r\u0131 bir \u015Fekilde i\u015Flenmesi sebebiyle zarara
+    u\u011Framan\u0131z halinde bu zarar\u0131n tazmin edilmesini isteme hakk\u0131na
+    sahipsiniz.\n\n KVK Kanunu uyar\u0131nca Ki\u015Fisel Verilerin A\xE7\u0131k
+    R\u0131za Olmaks\u0131z\u0131n \u0130\u015Fleyebilece\u011Fi Haller;\n\nKVK Kanunu\u2019nun
+    5. maddesi uyar\u0131nca, a\u015Fa\u011F\u0131daki hallerde a\xE7\u0131k r\u0131zan\u0131z
+    aranmaks\u0131z\u0131n a\u015Fa\u011F\u0131da belirtilen Ki\u015Fisel verileriniz
+    i\u015Flenebilir:\n\nKanunlarda a\xE7\u0131k\xE7a \xF6ng\xF6r\xFClen hallerde,\nFiili
+    imk\xE2ns\u0131zl\u0131k nedeniyle veri sahibi olarak r\u0131zan\u0131z\u0131
+    a\xE7\u0131klayamayacak durumda olman\u0131z veya r\u0131zan\u0131za hukuki ge\xE7erlilik
+    tan\u0131nmayan hallerde kendinizin ya da bir ba\u015Fkas\u0131n\u0131n hayat\u0131
+    veya beden b\xFCt\xFCnl\xFC\u011F\xFCn\xFCn korunmas\u0131 i\xE7in ki\u015Fisel
+    verinizin i\u015Flenmesinin zorunlu olmas\u0131,\nBir s\xF6zle\u015Fmenin kurulmas\u0131
+    veya ifas\u0131yla do\u011Frudan do\u011Fruya ilgili olmas\u0131 kayd\u0131yla,
+    s\xF6zle\u015Fmenin taraflar\u0131na ait ki\u015Fisel verilerinizin i\u015Flenmesinin
+    gerekli olmas\u0131,\nBir hukuki y\xFCk\xFCml\xFCl\xFC\u011F\xFCn yerine getirilebilmesi
+    i\xE7in zorunlu olmas\u0131,\nKi\u015Fisel verilerinizin taraf\u0131n\u0131zca
+    alenile\u015Ftirilmi\u015F olmas\u0131,\nBir hakk\u0131n tesisi, kullan\u0131lmas\u0131
+    veya korunmas\u0131 i\xE7in veri i\u015Flemenin zorunlu olmas\u0131,\nSahip oldu\u011Funuz
+    temel hak ve \xF6zg\xFCrl\xFCklerinize zarar vermemek kayd\u0131yla, Bluee Game
+    Studio'nun me\u015Fru menfaatleri i\xE7in veri i\u015Flenmesinin zorunlu olmas\u0131.\nVeri
+    G\xFCvenli\u011Fi;\nBluee Game Studio ki\u015Fisel verilerinizi bilgi g\xFCvenli\u011Fi
+    standartlar\u0131 ve prosed\xFCrleri gere\u011Fince al\u0131nmas\u0131 gereken
+    t\xFCm teknik ve idari g\xFCvenlik kontrollerine tam uygunlukla ve muhtemel risklere
+    kar\u015F\u0131 uygun bir d\xFCzeyde korumaktad\u0131r.\x03 \x03\x03\x03\x03"
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
+  m_sharedMaterial: {fileID: -7523812369735629101, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4291426551
+  m_fontColor: {r: 0.96862745, g: 0.972549, b: 0.7882353, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 30
+  m_fontSizeBase: 30
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 8
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1547584719
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1547584716}
   m_CullTransparentMesh: 1
 --- !u!1 &1555505353
 GameObject:
@@ -17150,6 +18208,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1570327286}
   - component: {fileID: 1570327287}
+  - component: {fileID: 1570327288}
   m_Layer: 5
   m_Name: HelpButton
   m_TagString: Untagged
@@ -17222,6 +18281,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1570327288
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570327285}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1577652483
 GameObject:
   m_ObjectHideFlags: 0
@@ -17368,6 +18439,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1580177508}
   - component: {fileID: 1580177509}
+  - component: {fileID: 1580177510}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -17452,6 +18524,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1580177510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1580177507}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1634108215
 GameObject:
   m_ObjectHideFlags: 0
@@ -17509,7 +18593,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\xA9 2025 ... Studios. T\xFCm haklar\u0131 sakl\u0131d\u0131r."
+  m_text: "\xA9 2025 Bluee Game Studios. All rights reserved."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
   m_sharedMaterial: {fileID: -7523812369735629101, guid: 80aee6b680ebd4a729a6b6b122de3cd4, type: 2}
@@ -17536,8 +18620,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -17809,6 +18893,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1705381022}
   - component: {fileID: 1705381023}
+  - component: {fileID: 1705381024}
   m_Layer: 5
   m_Name: MarketButton
   m_TagString: Untagged
@@ -17881,6 +18966,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1705381024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1705381021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1710665441
 GameObject:
   m_ObjectHideFlags: 0
@@ -18052,7 +19149,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 200, y: 0}
-  m_SizeDelta: {x: 650, y: 100}
+  m_SizeDelta: {x: 750, y: 100}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1724906477
 MonoBehaviour:
@@ -18074,7 +19171,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: studios@info.com
+  m_text: blueegamestudio@gmail.com
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 80f0716472aec48979da91665a7a2081, type: 2}
   m_sharedMaterial: {fileID: 851645585079260003, guid: 80f0716472aec48979da91665a7a2081, type: 2}
@@ -18101,7 +19198,7 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 50
+  m_fontSize: 47.35
   m_fontSizeBase: 36
   m_fontWeight: 400
   m_enableAutoSizing: 1
@@ -18163,6 +19260,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1732080257}
   - component: {fileID: 1732080258}
+  - component: {fileID: 1732080259}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -18247,6 +19345,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1732080259
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1732080256}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1744188073
 GameObject:
   m_ObjectHideFlags: 0
@@ -18332,6 +19442,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1749007178}
   - component: {fileID: 1749007179}
+  - component: {fileID: 1749007180}
   m_Layer: 5
   m_Name: AchievementsButton
   m_TagString: Untagged
@@ -18404,6 +19515,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1749007180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749007177}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1749770077
 GameObject:
   m_ObjectHideFlags: 0
@@ -18415,6 +19538,7 @@ GameObject:
   - component: {fileID: 1749770078}
   - component: {fileID: 1749770081}
   - component: {fileID: 1749770080}
+  - component: {fileID: 1749770082}
   m_Layer: 5
   m_Name: ADSButton
   m_TagString: Untagged
@@ -18497,6 +19621,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1749770082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749770077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1784504016
 GameObject:
   m_ObjectHideFlags: 0
@@ -18679,7 +19815,7 @@ RectTransform:
   m_Children:
   - {fileID: 2072516742}
   - {fileID: 668225839}
-  - {fileID: 527647968}
+  - {fileID: 248228946}
   m_Father: {fileID: 951828576}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -18812,6 +19948,7 @@ GameObject:
   - component: {fileID: 1832820286}
   - component: {fileID: 1832820285}
   - component: {fileID: 1832820284}
+  - component: {fileID: 1832820287}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -18932,6 +20069,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1832820282}
   m_CullTransparentMesh: 1
+--- !u!114 &1832820287
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1832820282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1846188295
 GameObject:
   m_ObjectHideFlags: 0
@@ -18942,6 +20091,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1846188296}
   - component: {fileID: 1846188297}
+  - component: {fileID: 1846188298}
   m_Layer: 5
   m_Name: NextButton
   m_TagString: Untagged
@@ -19026,6 +20176,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1846188298
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1846188295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1854654509
 GameObject:
   m_ObjectHideFlags: 0
@@ -19308,6 +20470,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1868438479}
   - component: {fileID: 1868438480}
+  - component: {fileID: 1868438481}
   m_Layer: 5
   m_Name: InstructiveButton
   m_TagString: Untagged
@@ -19381,6 +20544,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &1868438481
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868438478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1870276914
 GameObject:
   m_ObjectHideFlags: 0
@@ -19468,6 +20643,7 @@ GameObject:
   - component: {fileID: 1871878761}
   - component: {fileID: 1871878760}
   - component: {fileID: 1871878759}
+  - component: {fileID: 1871878762}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -19576,6 +20752,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1871878757}
   m_CullTransparentMesh: 1
+--- !u!114 &1871878762
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1871878757}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1899007765
 GameObject:
   m_ObjectHideFlags: 0
@@ -19799,6 +20987,7 @@ GameObject:
   - component: {fileID: 1899752771}
   - component: {fileID: 1899752770}
   - component: {fileID: 1899752769}
+  - component: {fileID: 1899752772}
   m_Layer: 5
   m_Name: LanguageButton
   m_TagString: Untagged
@@ -19907,6 +21096,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1899752767}
   m_CullTransparentMesh: 1
+--- !u!114 &1899752772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899752767}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1916754976
 GameObject:
   m_ObjectHideFlags: 0
@@ -20454,6 +21655,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1983774416}
   - component: {fileID: 1983774417}
+  - component: {fileID: 1983774418}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -20538,6 +21740,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1983774418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983774415}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &1996640407
 GameObject:
   m_ObjectHideFlags: 0
@@ -20714,7 +21928,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
   m_AnchoredPosition: {x: 200, y: 0}
-  m_SizeDelta: {x: 400, y: 100}
+  m_SizeDelta: {x: 725, y: 100}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &2012350795
 MonoBehaviour:
@@ -20736,7 +21950,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: ... Studios
+  m_text: Bluee Game Studios
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 80f0716472aec48979da91665a7a2081, type: 2}
   m_sharedMaterial: {fileID: 851645585079260003, guid: 80f0716472aec48979da91665a7a2081, type: 2}
@@ -20827,6 +22041,7 @@ GameObject:
   - component: {fileID: 2057121523}
   - component: {fileID: 2057121522}
   - component: {fileID: 2057121521}
+  - component: {fileID: 2057121524}
   m_Layer: 5
   m_Name: ADSButton
   m_TagString: Untagged
@@ -20935,6 +22150,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2057121519}
   m_CullTransparentMesh: 1
+--- !u!114 &2057121524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2057121519}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &2057265044
 GameObject:
   m_ObjectHideFlags: 0
@@ -21241,6 +22468,7 @@ GameObject:
   - component: {fileID: 2072516745}
   - component: {fileID: 2072516744}
   - component: {fileID: 2072516743}
+  - component: {fileID: 2072516746}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -21349,6 +22577,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2072516741}
   m_CullTransparentMesh: 1
+--- !u!114 &2072516746
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2072516741}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &2074579985
 GameObject:
   m_ObjectHideFlags: 0
@@ -21359,6 +22599,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2074579986}
   - component: {fileID: 2074579987}
+  - component: {fileID: 2074579988}
   m_Layer: 5
   m_Name: SkipButton
   m_TagString: Untagged
@@ -21443,6 +22684,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &2074579988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2074579985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &2080344618
 GameObject:
   m_ObjectHideFlags: 0
@@ -21664,6 +22917,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2117030582}
   - component: {fileID: 2117030583}
+  - component: {fileID: 2117030584}
   m_Layer: 5
   m_Name: PlayNowButton
   m_TagString: Untagged
@@ -21737,6 +22991,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2117030584
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2117030581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &2127347995
 GameObject:
   m_ObjectHideFlags: 0
@@ -21885,6 +23151,7 @@ GameObject:
   - component: {fileID: 2131784509}
   - component: {fileID: 2131784508}
   - component: {fileID: 2131784507}
+  - component: {fileID: 2131784510}
   m_Layer: 5
   m_Name: BackButton
   m_TagString: Untagged
@@ -22005,6 +23272,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2131784505}
   m_CullTransparentMesh: 1
+--- !u!114 &2131784510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2131784505}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &2135727968
 GameObject:
   m_ObjectHideFlags: 0
@@ -22015,6 +23294,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2135727969}
   - component: {fileID: 2135727970}
+  - component: {fileID: 2135727971}
   m_Layer: 5
   m_Name: SettingsButton
   m_TagString: Untagged
@@ -22087,6 +23367,79 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2135727971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2135727968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
+--- !u!1001 &5424420926694982775
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 6303237291156818462, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_Name
+      value: AudioManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.65623
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.10609
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7674728151628109708, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8277234072504215031, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
+      propertyPath: musicVolume
+      value: 0.13
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4219e901ea4aa46fc98e487b473429af, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -22095,3 +23448,4 @@ SceneRoots:
   - {fileID: 633778365}
   - {fileID: 1038888351}
   - {fileID: 266300637}
+  - {fileID: 5424420926694982775}

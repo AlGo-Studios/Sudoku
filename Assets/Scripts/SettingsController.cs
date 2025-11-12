@@ -21,6 +21,7 @@ public class SettingsController : MonoBehaviour
     [SerializeField] private GameObject languageDropdown;
     [SerializeField] private GameObject languageRowClosedRoot;
     [SerializeField] private Button languageOutsideBlocker;
+    [SerializeField] private Button languageHeaderCloseButton;
 
     [Header("Sound & Music")]
     [SerializeField] private Button soundButton;
@@ -54,6 +55,7 @@ public class SettingsController : MonoBehaviour
 
         if (languageRowButton) languageRowButton.onClick.AddListener(ToggleLanguage);
         if (languageOutsideBlocker) languageOutsideBlocker.onClick.AddListener(CloseAllDropdowns);
+        if (languageHeaderCloseButton) languageHeaderCloseButton.onClick.AddListener(CloseAllDropdowns);
 
         // Rows
         if (privacyRowButton) privacyRowButton.onClick.AddListener(() => ShowOnly(privacyPanel));
@@ -91,6 +93,7 @@ public class SettingsController : MonoBehaviour
         if (languageRowClosedRoot) languageRowClosedRoot.SetActive(!open);
         if (languageDropdown) languageDropdown.SetActive(open);
         if (languageOutsideBlocker) languageOutsideBlocker.gameObject.SetActive(open);
+        if (languageHeaderCloseButton) languageHeaderCloseButton.gameObject.SetActive(open);
     }
 
     private void CloseAllDropdowns()
@@ -126,6 +129,8 @@ public class SettingsController : MonoBehaviour
         soundOn = !soundOn;
         PlayerPrefs.SetInt(KEY_SOUND, soundOn ? 1 : 0);
         RefreshSoundUI();
+
+        AudioManager.Instance?.RefreshFromPrefs();   // EKLE
     }
 
     private void RefreshSoundUI()
@@ -140,6 +145,8 @@ public class SettingsController : MonoBehaviour
         musicOn = !musicOn;
         PlayerPrefs.SetInt(KEY_MUSIC, musicOn ? 1 : 0);
         RefreshMusicUI();
+
+        AudioManager.Instance?.RefreshFromPrefs();   // EKLE
     }
 
     private void RefreshMusicUI()

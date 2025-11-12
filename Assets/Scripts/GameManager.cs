@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.EventSystems;
 
 public class GameManager : MonoBehaviour
 {
@@ -12,12 +13,39 @@ public class GameManager : MonoBehaviour
     [SerializeField] private SubGrid subGridPrefab;
     [SerializeField] private TMP_Text levelText;
 
+    [SerializeField] private Transform boardRoot;
+    [SerializeField] private SpriteRenderer bgRenderer;
+
     [Header("UI")]
     [SerializeField] private Button[] digitButtons = new Button[9];
 
     [Header("Digit Highlight (only board taps)")]
     [SerializeField] private bool digitHighlightEnabled = true;
     [SerializeField, Range(0f, 1f)] private float digitDimAlpha = 0.35f;
+
+    // ---- Stars (Gameplay üst şerit) ----
+    [Header("Stars")]
+    [SerializeField] private Image[] gameplayStars = new Image[3]; // GamePanel’deki 3 yıldız (soldan sağa)
+    [SerializeField] private Sprite starEmpty;
+    [SerializeField] private Sprite starFilled;
+
+    // ---- Note Button Visual ----
+    [Header("Note Button Visual")]
+    [SerializeField] private Button noteButton;        // NoteButton (Button component)
+    [SerializeField] private Image noteButtonImage;    // NoteButton üzerindeki Image (gezegen PNG)
+    [SerializeField] private Image noteIconImage;      // (opsiyonel) ayrı bir kalem ikon Image varsa atarsın
+
+    // Aktif/Pasif görünüm ayarları
+    [SerializeField] private Color noteOnTint = new Color(1f, 1f, 1f, 1f);        // aktif: tam parlak
+    [SerializeField] private Color noteOffTint = new Color(0.7f, 0.7f, 0.7f, 0.85f); // pasif: mat
+    [SerializeField] private float noteOnScale = 1.1f; // aktifken hafif büyüt
+
+    [SerializeField] private int maxMistakes = 3;
+    private int mistakes = 0;
+
+    [SerializeField] private int hintCost = 15;
+
+    private bool extraStarUsed = false;
 
     private const int GRID_SIZE = 9;
     private const int SUBGRID_SIZE = 3;
@@ -34,11 +62,15 @@ public class GameManager : MonoBehaviour
     // 0 = kapalı, 1..9 = vurgulanan rakam
     [SerializeField, HideInInspector] private int currentHighlightedDigit = 0;
 
+
     private void Start()
     {
         hasGameFinished = false;
         selectedCell = null;
         cells = new Cell[GRID_SIZE, GRID_SIZE];
+        mistakes = 0;
+        extraStarUsed = false;
+        UpdateStarsUI();
 
         var db = LevelRepository.LoadFromResources();
         int level = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
@@ -54,61 +86,62 @@ public class GameManager : MonoBehaviour
 
         RefreshDigitButtons();
         if (digitHighlightEnabled) ClearDigitHighlights();
+
+        UpdateNoteButtonVisual(pencilMode);
     }
 
     private void Update()
     {
+        if (IsInputLocked()) return;
+
         if (hasGameFinished || !Input.GetMouseButtonDown(0)) return;
 
         var cam = Camera.main; if (!cam) return;
         Vector3 mp = cam.ScreenToWorldPoint(Input.mousePosition);
         RaycastHit2D hit = Physics2D.Raycast(new Vector2(mp.x, mp.y), Vector2.zero);
-        if (!hit) return;
+
+        if (!hit)
+        {
+            // ✅ UI ÜZERİNDEYKEN “boş alan” SAYMA → hiçbir temizleme yapma
+            if (EventSystem.current != null && EventSystem.current.IsPointerOverGameObject())
+                return;
+
+            // Gerçekten boş alansa digit highlight’ı kapat
+            if (digitHighlightEnabled && currentHighlightedDigit != 0)
+            {
+                ClearDigitHighlights();
+                currentHighlightedDigit = 0;
+            }
+            return;
+        }
+
         if (!hit.collider.TryGetComponent(out Cell tapped)) return;
 
-        // ---- SADECE TAHTA TIKLAMASI İÇİN DIGIT-HIGHLIGHT AKIŞI
+        // --- HÜCREYE BASINCA DIGIT-HIGHLIGHT DAVRANIŞI (butonla birebir aynı) ---
         if (digitHighlightEnabled)
         {
-            int val = tapped.GetValue();
+            int v = tapped.GetValue();
 
-            if (val > 0) // DOLU HÜCRE
+            if (v > 0)
             {
-                if (tapped.isLocked)
+                // Farklı bir rakama bastıysan: tek tıkta geçiş (önce kapat, sonra aç)
+                if (currentHighlightedDigit != v)
                 {
-                    // Başlangıç sayısı → satır/sütun/kutu highlight'ını temizle, sadece digit highlight göster
-                    ClearSelection();
-
-                    if (currentHighlightedDigit == 0)
-                    {
-                        ClearDigitHighlights();
-                        HighlightDigit(val);
-                        currentHighlightedDigit = val;
-                    }
-                    else
-                    {
-                        ClearDigitHighlights();
-                        currentHighlightedDigit = 0;
-                    }
-                    return; // kilitli hücrede seçim yok
+                    ClearDigitHighlights();
+                    HighlightDigit(v);
+                    currentHighlightedDigit = v;
                 }
-                else
+                // Aynı rakamsa: hiçbir şey yapma (highlight aynı kalsın)
+            }
+            else
+            {
+                // Boş hücreye basınca digit highlight’ı kapat
+                if (currentHighlightedDigit != 0)
                 {
-                    // Oyuncunun yazdığı dolu hücre → digit highlight toggle, ardından seçim yapılacak
-                    if (currentHighlightedDigit == 0)
-                    {
-                        ClearDigitHighlights();
-                        HighlightDigit(val);
-                        currentHighlightedDigit = val;
-                    }
-                    else
-                    {
-                        ClearDigitHighlights();
-                        currentHighlightedDigit = 0;
-                    }
-                    // return etme → aşağıda seçim yapılacak
+                    ClearDigitHighlights();
+                    currentHighlightedDigit = 0;
                 }
             }
-            // BOŞ HÜCRE: digit highlight olduğu gibi kalsın
         }
 
         // Kilitli hücre ise seçtirmeden çık
@@ -116,6 +149,17 @@ public class GameManager : MonoBehaviour
 
         // Normal seçim
         OnCellClicked(tapped);
+    }
+
+    private bool IsPointerOverUI()
+    {
+#if UNITY_EDITOR || UNITY_STANDALONE
+        return EventSystem.current && EventSystem.current.IsPointerOverGameObject();
+#else
+    if (EventSystem.current == null) return false;
+    if (Input.touchCount == 0) return EventSystem.current.IsPointerOverGameObject();
+    return EventSystem.current.IsPointerOverGameObject(Input.GetTouch(0).fingerId);
+#endif
     }
 
     // Satır/sütun/kutu highlight'ını tamamen temizler (değer/not değişmez)
@@ -128,6 +172,7 @@ public class GameManager : MonoBehaviour
 
     private void SpawnCells()
     {
+        // --- Level verisi ---
         var db = LevelRepository.LoadFromResources();
         int level = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
         if (levelText) levelText.text = $"LEVEL {level}";
@@ -136,24 +181,102 @@ public class GameManager : MonoBehaviour
         int[,] solution = LevelRepository.Unflatten(db.levels[level - 1].solution);
         this.solution = solution;
 
-        for (int s = 0; s < GRID_SIZE; s++)
+        // --- Kontroller ---
+        if (!boardRoot || !bgRenderer)
         {
-            Vector3 pos = startPos + (s % 3) * offsetX * Vector3.right + (s / 3) * offsetY * Vector3.up;
-            SubGrid sg = Instantiate(subGridPrefab, pos, Quaternion.identity);
+            Debug.LogError("GameManager → boardRoot veya bgRenderer atanmadı!");
+            return;
+        }
 
+        // --- BG merkezine hizala ---
+        Bounds bb = bgRenderer.bounds;
+        boardRoot.position = new Vector3(bb.center.x, bb.center.y, boardRoot.position.z);
+
+        // --- Ölçek ve boşluklar ---
+        const float subGridScale = 30f; // alt-gridlerin büyüklüğü
+        const float innerGap = 1f;  // alt-gridler arası boşluk (daha küçük)
+        const float edgePad = 7f;  // dış kenarlardan boşluk (sol/sağ + üst/alt)
+
+        // Prefabın ham eni -> tek alt-grid world eni
+        float baseW = subGridPrefab.GetComponent<SpriteRenderer>().size.x; // ~9.48
+        float subW = baseW * subGridScale;
+
+        // TOPLAM kenar: 3 subgrid + 2 iç boşluk + 2 kenar boşluğu
+        float total = 3f * subW + 2f * innerGap + 2f * edgePad;
+        float step = subW + innerGap; // kolon/satır adımı
+
+        // Sol-alt merkez (BoardRoot lokali) -> kenar boşluğunu ekleyerek tam ortala
+        float left = -total * 0.5f + edgePad + subW * 0.5f;
+        float bottom = -total * 0.5f + edgePad + subW * 0.5f;
+
+        // --- Üret, ölçekle, konumla ---
+        for (int s = 0; s < 9; s++)
+        {
+            int col = s % 3, row = s / 3;
+
+            SubGrid sg = Instantiate(subGridPrefab, boardRoot);
+            sg.transform.localScale = Vector3.one * subGridScale;
+            sg.transform.localRotation = Quaternion.identity;
+
+            float x = left + col * step;
+            float y = bottom + row * step;
+            sg.transform.localPosition = new Vector3(x, y, 0f);
+
+            // Hücre bağlama
             int sr = (s / 3) * 3;
             int sc = (s % 3) * 3;
-            for (int j = 0; j < GRID_SIZE; j++)
+            for (int j = 0; j < 9; j++)
             {
                 int r = sr + j / 3;
                 int c = sc + j % 3;
 
                 Cell cell = sg.cells[j];
-                cell.row = r;
-                cell.col = c;
+                cell.row = r; cell.col = c;
                 cell.Init(puzzle[r, c]);
-
                 cells[r, c] = cell;
+
+                // Metin görünürlüğü (önceden eklediğimiz yardımcıyı kullan)
+                // FixCellTextVisibility(cell);
+            }
+        }
+    }
+
+    private void UpdateStarsUI()
+    {
+        if (gameplayStars == null) return;
+        int lit = Mathf.Clamp(maxMistakes - mistakes, 0, 3); // kalan yıldız
+        for (int i = 0; i < gameplayStars.Length; i++)
+        {
+            var img = gameplayStars[i];
+            if (!img) continue;
+            img.sprite = (i < lit) ? starFilled : starEmpty;
+        }
+    }
+
+    private void RegisterMistake()
+    {
+        AudioManager.Instance?.PlayWrong();   // EKLE
+
+        if (hasGameFinished) return;
+        if (mistakes >= maxMistakes) return;
+
+        mistakes++;
+        UpdateStarsUI();
+
+        if (mistakes >= maxMistakes)
+        {
+            hasGameFinished = true;
+
+            var pc = PanelController.Instance;
+            if (pc != null)
+            {
+                if (extraStarUsed) pc.OpenLost();
+                else pc.OpenExtraStar();
+            }
+            else
+            {
+                Debug.LogError("[GameManager] PanelController yok. Kitlemeyi önlemek için oyunu pause etmiyorum.");
+                hasGameFinished = false; // Oyun devam etsin (en azından kilitlenmesin)
             }
         }
     }
@@ -171,9 +294,25 @@ public class GameManager : MonoBehaviour
 
     public void OnDigitButton(int n)
     {
+        if (IsInputLocked()) return;
+
         activeDigit = n;
+
+        // TEK TIKTA GEÇİŞ: önce eskisini kapat, sonra bastığın rakamı aç
+        if (digitHighlightEnabled)
+        {
+            ClearDigitHighlights();
+            HighlightDigit(n);
+            currentHighlightedDigit = n;
+        }
+
+        // --- 2) Seçili hücre yoksa burada DUR (highlight zaten açıldı) ---
         if (selectedCell == null) return;
 
+        // --- 3) Kilitli hücrede yazma yok ---
+        if (selectedCell.isLocked) return;
+
+        // --- 4) NOTE (pencil) modu: sadece not ekle/çıkar ---
         if (pencilMode)
         {
             if (selectedCell.GetValue() == 0)
@@ -184,17 +323,55 @@ public class GameManager : MonoBehaviour
             return;
         }
 
+        // --- 5) Yanlış hamle kontrolü (mevcut akışın aynısı) ---
+        if (n != 0 && solution != null)
+        {
+            int row = selectedCell.row;
+            int col = selectedCell.col;
+            int prevValue = selectedCell.GetValue();
+            if (n != prevValue)
+            {
+                int correct = solution[row, col];
+                if (n != correct)
+                {
+                    RegisterMistake();
+                }
+                else
+                {
+                    AudioManager.Instance?.PlayCorrect();
+                }
+            }
+        }
+
+        // --- 6) Değeri uygula ve UI tazele ---
         UpdateCellValue(n);
         AfterPlaceValue_UpdateNotes(selectedCell, n);
         selectedCell.RefreshNotesVisual(AllowedForCell(selectedCell.row, selectedCell.col));
         RefreshDigitButtons();
     }
 
-    public void OnNoteButtonClicked() => SetPencilMode(!pencilMode);
+    private void UpdateNoteButtonVisual(bool on)
+    {
+        if (noteButtonImage) noteButtonImage.color = on ? noteOnTint : noteOffTint;
+
+        // Ayrı bir ikon Image’ın varsa onu da renkle veya hafif scale ile destekleyebilirsin
+        if (noteIconImage) noteIconImage.color = on ? Color.white : new Color(1f, 1f, 1f, 0.9f);
+
+        if (noteButton) noteButton.transform.localScale = on ? Vector3.one * noteOnScale : Vector3.one;
+    }
+
+    public void OnNoteButtonClicked()
+    {
+        if (IsInputLocked()) return;
+        SetPencilMode(!pencilMode);
+    }
 
     private void SetPencilMode(bool on)
     {
         pencilMode = on;
+
+        UpdateNoteButtonVisual(on);   // <<< EKLEDİK
+
         ForEachCell(c => c.SetShowAllCandidates(false));
         if (selectedCell != null) selectedCell.RefreshNotesVisual(null);
         RefreshDigitButtons(); // NOTE ON/OFF geçişinde butonları tazele
@@ -202,6 +379,8 @@ public class GameManager : MonoBehaviour
 
     public void OnErasePressed()
     {
+        if (IsInputLocked()) return;
+
         if (hasGameFinished || selectedCell == null) return;
 
         if (pencilMode)
@@ -231,9 +410,21 @@ public class GameManager : MonoBehaviour
 
     public void OnHintButtonClicked()
     {
-        if (hasGameFinished) return;
-        if (hintCredits == 0) return;
+        if (IsInputLocked()) return;
 
+        if (hasGameFinished) return;
+
+        // 1) Yeterli coin var mı?
+        if (SaveManager.GetCoins() < hintCost)   // hintCost = 15 (Inspector’dan da ayarlayabilirsin)
+        {
+            PanelController.Instance?.OpenCoinsShop();
+            return;
+        }
+
+        // 2) Coin'i düş
+        SaveManager.AddCoins(-hintCost);
+
+        // 3) Hedef hücreyi bul: seçili ve boşsa onu, yoksa ilk boş hücreyi
         Cell target = (selectedCell != null && selectedCell.GetValue() == 0) ? selectedCell : FindBestEmptyCell();
         if (target == null) return;
 
@@ -244,13 +435,13 @@ public class GameManager : MonoBehaviour
         if (selectedCell != null && selectedCell != target) selectedCell.Reset();
         selectedCell = target;
 
+        // 4) Hücreyi doldur ve görselleri tazele
         UpdateCellValue(correct);
         AfterPlaceValue_UpdateNotes(selectedCell, correct);
         selectedCell.RefreshNotesVisual(AllowedForCell(r, c));
-
-        if (hintCredits > 0) hintCredits--;
         RefreshDigitButtons();
 
+        // 5) İstersen rakam vurgusu (digit highlight)
         if (digitHighlightEnabled)
         {
             ClearDigitHighlights();
@@ -258,6 +449,41 @@ public class GameManager : MonoBehaviour
             currentHighlightedDigit = correct;
         }
     }
+
+    public void OnHintPressed_Coins()
+    {
+        if (IsInputLocked()) return;
+
+        if (SaveManager.GetCoins() < hintCost)
+        {
+            PanelController.Instance?.OpenCoinsShop_FromGame();
+            return;
+        }
+
+        SaveManager.AddCoins(-hintCost);
+
+        // --- Basit bir hint örneği (sende hali hazırda başka bir metot varsa onu çağır) ---
+        // Önce selectedCell varsa ve boşsa onu doldur, yoksa ilk boş hücreyi doldur.
+        Cell target = selectedCell && selectedCell.GetValue() == 0 ? selectedCell : null;
+        if (!target)
+        {
+            for (int r = 0; r < GRID_SIZE && !target; r++)
+                for (int c = 0; c < GRID_SIZE && !target; c++)
+                    if (cells[r, c].GetValue() == 0) target = cells[r, c];
+        }
+
+        if (target)
+        {
+            int v = solution[target.row, target.col];
+            activeDigit = v;
+            UpdateCellValue(v);
+            AfterPlaceValue_UpdateNotes(target, v);
+            target.RefreshNotesVisual(AllowedForCell(target.row, target.col));
+            RefreshDigitButtons();
+            CheckWin(); // belki bitirmiş olur
+        }
+    }
+
 
     private void UpdateCellValue(int v)
     {
@@ -275,13 +501,58 @@ public class GameManager : MonoBehaviour
     {
         for (int r = 0; r < GRID_SIZE; r++)
             for (int c = 0; c < GRID_SIZE; c++)
-                if (cells[r, c].GetValue() == 0 || cells[r, c].isIncorrect)
+                if (cells[r, c].GetValue() == 0
+                    || cells[r, c].isIncorrect
+                    || cells[r, c].isSolutionMismatch)   // ✨ yeni
                     return;
+
 
         hasGameFinished = true;
         ForEachCell(c => c.UpdateWin());
-        Invoke(nameof(GoToNextLevel), 2f);
+
+        int starsEarned = Mathf.Clamp(maxMistakes - mistakes, 0, 3);
+
+        // --- level index ve önceki rekor ---
+        var db = LevelRepository.LoadFromResources();
+        int levelIndex = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
+        int prevBest = SaveManager.GetStars(levelIndex);
+
+        // --- coin farkı (sadece rekor artarsa eklenir) ---
+        int CoinsFor(int s) => (s <= 0) ? 0 : (s == 1 ? 10 : (s == 2 ? 20 : 30));
+        int rewardDelta = Mathf.Max(0, CoinsFor(starsEarned) - CoinsFor(prevBest));
+
+        // --- rekor yıldızı kaydet ---
+        int newBest = Mathf.Max(prevBest, starsEarned);
+        if (newBest != prevBest)
+            SaveManager.SetStars(levelIndex, (byte)newBest);
+
+        // (opsiyonel) bir sonraki level aç
+        if (levelIndex < db.levels.Count)
+            SaveManager.SetUnlockedLevel(Mathf.Max(SaveManager.GetUnlockedLevel(), levelIndex + 1));
+
+        // --- coin ekle ---
+        if (rewardDelta > 0) SaveManager.AddCoins(rewardDelta);
+
+        // --- Win panelini yıldız + kazanılan coin ile aç ---
+        PanelController.Instance?.OpenWinWithStars(starsEarned, rewardDelta);
     }
+
+
+    private void SaveStarsForLevel(int stars)
+    {
+        var db = LevelRepository.LoadFromResources();
+        int levelIndex = Mathf.Clamp(PlayerPrefs.GetInt("Level", 1), 1, db.levels.Count);
+
+        byte prev = SaveManager.GetStars(levelIndex);
+        byte best = (byte)Mathf.Max(prev, stars);
+        if (best != prev)
+            SaveManager.SetStars(levelIndex, best);
+
+        // Bir sonraki level’ı da kilitten çıkar (isteğe bağlı ama yaygın davranış)
+        if (levelIndex < db.levels.Count)
+            SaveManager.SetUnlockedLevel(Mathf.Max(SaveManager.GetUnlockedLevel(), levelIndex + 1));
+    }
+
 
     private void HighlightSelection()
     {
@@ -412,13 +683,22 @@ public class GameManager : MonoBehaviour
         }
     }
 
-    // ----- Digit highlight helpers -----
     private void HighlightDigit(int n)
     {
         ForEachCell(cell =>
         {
             bool match = cell.GetValue() == n;
-            cell.SetDigitHighlight(true, match, digitDimAlpha);
+
+            if (match)
+            {
+                // Sadece eşleşenleri koyu yap
+                cell.SetDigitHighlight(true, true, digitDimAlpha);
+            }
+            else
+            {
+                // Diğerleri NORMAL kalsın (DIM kapalı = reset)
+                cell.SetDigitHighlight(false, false, digitDimAlpha);
+            }
         });
     }
 
@@ -478,4 +758,28 @@ public class GameManager : MonoBehaviour
                 }
         return best;
     }
+
+    public bool BuyExtraStar(int cost)
+    {
+        if (SaveManager.GetCoins() < cost) return false;   // para yetmiyor
+        if (mistakes <= 0) return false;                   // zaten eksiltilecek hata yok
+        if (hasGameFinished && !extraStarUsed)
+        {
+            // ExtraStar paneli açıkken çağrılır genelde, sorun değil
+        }
+
+        SaveManager.AddCoins(-cost);
+        mistakes = Mathf.Max(0, mistakes - 1);             // +1 yıldız = bir hatayı geri al
+        extraStarUsed = true;
+        hasGameFinished = false;                            // devam etsin
+        UpdateStarsUI();
+        return true;
+    }
+
+    // GameManager.cs içinde, sınıfın içine ekle
+    private bool IsInputLocked()
+    {
+        return PanelController.Instance && PanelController.Instance.IsAnyPanelOpen;
+    }
+
 }

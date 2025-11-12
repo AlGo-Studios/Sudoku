@@ -15,3 +15,5 @@ MonoBehaviour:
   id: D
   background: {fileID: 5029125863815700520, guid: 0d3154f65104c4a2f96f20d66039aea1, type: 3}
   button: {fileID: 3637881258500278266, guid: 4385413ed50224868bb65f4854819650, type: 3}
+  longPath: {fileID: 21300000, guid: 671f247b0471c47acbdcd957e1403695, type: 3}
+  scrollOffset: {x: 0, y: 0}

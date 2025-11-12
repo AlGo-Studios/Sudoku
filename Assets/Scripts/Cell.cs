@@ -14,16 +14,16 @@ public class Cell : MonoBehaviour
     [SerializeField] private TMP_Text[] noteTexts = new TMP_Text[9];
 
     [Header("Visual Settings")]
-    [SerializeField] private Color colNormalBG = new Color(1,1,1,1);
-    [SerializeField] private Color colNormalText = new Color(0.1f,0.1f,0.1f,1);
-    [SerializeField] private Color colHighlightBG = new Color(0.85f,0.92f,1f,1);
-    [SerializeField] private Color colSelectBG = new Color(0.65f,0.85f,1f,1);
-    [SerializeField] private Color colLockedText = new Color(0.05f,0.05f,0.05f,1);
-    [SerializeField] private Color colUserText = new Color(0.12f,0.12f,0.12f,1);
-    [SerializeField] private Color colIncorrectText = new Color(0.9f,0.1f,0.1f,1);
-    [SerializeField, Range(8,60)]  private int valueFontSize = 36;
-    [SerializeField, Range(6,30)]  private int noteFontSize = 14;
-    [SerializeField, Range(36,120)] private float notesPanelPixels = 64;
+    [SerializeField] private Color colNormalBG = new Color(1, 1, 1, 1);
+    [SerializeField] private Color colNormalText = new Color(0.1f, 0.1f, 0.1f, 1);
+    [SerializeField] private Color colHighlightBG = new Color(0.85f, 0.92f, 1f, 1);
+    [SerializeField] private Color colSelectBG = new Color(0.65f, 0.85f, 1f, 1);
+    [SerializeField] private Color colLockedText = new Color(0.05f, 0.05f, 0.05f, 1);
+    [SerializeField] private Color colUserText = new Color(0.12f, 0.12f, 0.12f, 1);
+    [SerializeField] private Color colIncorrectText = new Color(0.9f, 0.1f, 0.1f, 1);
+    [SerializeField, Range(8, 60)] private int valueFontSize = 36;
+    [SerializeField, Range(6, 30)] private int noteFontSize = 14;
+    [SerializeField, Range(36, 120)] private float notesPanelPixels = 64;
 
     [Header("State (read)")]
     public int row;
@@ -31,6 +31,13 @@ public class Cell : MonoBehaviour
     public int value { get; private set; } = 0;   // 0 = boş
     public bool isLocked { get; private set; } = false;
     public bool isIncorrect { get; set; } = false;
+    public bool isSolutionMismatch { get; set; } = false;
+
+    // NotesPanel’i editörde otomatik konumlandırmayı kapatmak için
+    [SerializeField] private bool autoLayoutNotes = true;
+#if UNITY_EDITOR
+    [SerializeField] private bool applyNotesLayoutInEditor = false; // editörde ZORLA uygula? (default: false)
+#endif
 
     // Notes
     private readonly HashSet<int> notes = new HashSet<int>(); // 1..9
@@ -52,6 +59,7 @@ public class Cell : MonoBehaviour
         notes.Clear();
         _isSelected = false;
         isIncorrect = false;
+        isSolutionMismatch = false;
 
         CacheCurrentColors();
         ApplyNotesLayout();
@@ -93,14 +101,24 @@ public class Cell : MonoBehaviour
 
     private void ApplyNotesLayout()
     {
-        if (notesPanel)
-        {
-            notesPanel.sizeDelta = new Vector2(notesPanelPixels, notesPanelPixels);
-            notesPanel.pivot = new Vector2(0f, 1f);
-            notesPanel.anchorMin = notesPanel.anchorMax = new Vector2(0f, 1f);
-            notesPanel.anchoredPosition = new Vector2(6f, -6f);
-        }
+        if (!notesPanel) return;
+
+        // Editörde override etme (isteyerek açmadıysan)
+#if UNITY_EDITOR
+        if (!Application.isPlaying && !applyNotesLayoutInEditor) return;
+#endif
+        if (!autoLayoutNotes) return;
+
+        // Varsayılan otomatik konum (sadece yukarıdaki şartlar sağlanırsa çalışır)
+        notesPanel.sizeDelta = new Vector2(notesPanelPixels, notesPanelPixels);
+        notesPanel.anchorMin = Vector2.zero;      // (0,0)
+        notesPanel.anchorMax = Vector2.one;       // (1,1)
+        notesPanel.pivot = new Vector2(0.5f, 0.5f);
+        notesPanel.anchoredPosition = Vector2.zero;
+        notesPanel.sizeDelta = Vector2.zero;
+
     }
+
 
     // ---------- Value / Notes API ----------
 
@@ -112,6 +130,9 @@ public class Cell : MonoBehaviour
 
         v = Mathf.Clamp(v, 0, 9);
         value = v;
+
+        isIncorrect = false;
+        isSolutionMismatch = false;
 
         if (value != 0) notes.Clear();
 
@@ -195,7 +216,7 @@ public class Cell : MonoBehaviour
         notesPanel.gameObject.SetActive(shouldShow);
     }
 
-    private void RedrawValueOnly()
+    public void RedrawValueOnly()
     {
         if (valueText)
         {
@@ -203,7 +224,7 @@ public class Cell : MonoBehaviour
             else valueText.text = value.ToString();
 
             if (isLocked) valueText.color = colLockedText;
-            else if (isIncorrect) valueText.color = colIncorrectText;
+            else if (isIncorrect || isSolutionMismatch) valueText.color = colIncorrectText;
             else valueText.color = colUserText;
 
             valueText.fontSize = valueFontSize; // autosize kapalı olduğundan bu geçerli
@@ -236,7 +257,7 @@ public class Cell : MonoBehaviour
         if (valueText)
         {
             if (value == 0) valueText.color = colUserText;
-            else valueText.color = isLocked ? colLockedText : (isIncorrect ? colIncorrectText : colUserText);
+            else valueText.color = isLocked ? colLockedText : ((isIncorrect || isSolutionMismatch) ? colIncorrectText : colUserText);
         }
 
         UpdateNotesPanelActive();
@@ -264,25 +285,41 @@ public class Cell : MonoBehaviour
 
         if (!on)
         {
-            // restore
+            // Tamamen eski görünüme dön
             SetBGColor(colNormalBG);
-            if (valueText) valueText.color = (value == 0) ? colUserText : (isLocked ? colLockedText : (isIncorrect ? colIncorrectText : colUserText));
+            if (valueText)
+            {
+                // kilit / yanlış / kullanıcı rengi hiyerarşisini koru
+                valueText.color = (value == 0)
+                    ? colUserText
+                    : (isLocked ? colLockedText : (isIncorrect ? colIncorrectText : colUserText));
+            }
             return;
         }
 
-        // DIM uygula: eşleşmeyenleri soluklaştır
-        Color bg = colNormalBG;
-        if (!match)
+        // *** YENİ MANTIĞIMIZ ***
+        // Sadece eşleşen hücreyi koyulaştır, diğerlerini NORMAL bırak
+        if (match)
         {
-            bg.a *= (1f - (1f - dimAlpha)); // hafifçe sol
-        }
-        SetBGColor(bg);
+            // İstersen burada colSelectBG de kullanabilirsin
+            SetBGColor(colHighlightBG);
 
-        if (valueText)
+            if (valueText)
+            {
+                var t = valueText.color; t.a = 1f;
+                valueText.color = t;
+            }
+        }
+        else
         {
-            var t = valueText.color;
-            t.a = match ? 1f : dimAlpha;
-            valueText.color = t;
+            // Eşleşmeyen hücre: normal görünüm (DIM YOK!)
+            SetBGColor(colNormalBG);
+
+            if (valueText)
+            {
+                var t = valueText.color; t.a = 1f;
+                valueText.color = t;
+            }
         }
     }
 
@@ -307,7 +344,7 @@ public class Cell : MonoBehaviour
     {
         // value & note yazılarının UI güvenli ayarları
         ApplyRaycastAndSizing();
-        ApplyNotesLayout();
+        //ApplyNotesLayout();
 
         // noteTexts yoksa/eksikse otomatik topla (isim sırasına göre)
         if (noteTexts == null || noteTexts.Length != 9)
@@ -317,7 +354,7 @@ public class Cell : MonoBehaviour
         var tmps = GetComponentsInChildren<TMP_Text>(true);
         for (int i = 0; i < 9; i++)
         {
-            string want = $"Note_{i+1}";
+            string want = $"Note_{i + 1}";
             foreach (var t in tmps)
             {
                 if (t.name == want) { noteTexts[i] = t; break; }
@@ -328,7 +365,7 @@ public class Cell : MonoBehaviour
         for (int i = 0; i < 9; i++)
         {
             if (!noteTexts[i])
-                Debug.LogWarning($"[Cell:{name}] noteTexts[{i}] atanmamış. (Note_{i+1}) bekleniyor.", this);
+                Debug.LogWarning($"[Cell:{name}] noteTexts[{i}] atanmamış. (Note_{i + 1}) bekleniyor.", this);
         }
         if (!valueText) Debug.LogWarning($"[Cell:{name}] valueText atanmadı.", this);
         if (!bgImage && !bgSprite) Debug.LogWarning($"[Cell:{name}] bgImage/bgSprite atanmadı (arkaplan rengi verilemeyecek).", this);

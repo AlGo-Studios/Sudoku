@@ -312,6 +312,7 @@ GameObject:
   - component: {fileID: 3360097959159595910}
   - component: {fileID: 436751506988506834}
   - component: {fileID: 6346888102093238445}
+  - component: {fileID: 2746531180463448952}
   m_Layer: 5
   m_Name: ButtonBG
   m_TagString: Untagged
@@ -422,6 +423,18 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2746531180463448952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6548601107123158349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae2388341445541cd9a7795840e2f21e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonClickSfx
 --- !u!1 &7486259297391364163
 GameObject:
   m_ObjectHideFlags: 0
@@ -481,6 +494,7 @@ MonoBehaviour:
   - {fileID: 1797834138587669170}
   starEmpty: {fileID: 542502237059577281, guid: 74c42c484e8754f24a7028fb39caaf52, type: 3}
   starFilled: {fileID: -1680018548259625810, guid: 501b6aaf8dda84d359edc86a0cb8c384, type: 3}
+  icon: {fileID: 0}
   levelIndex: 0
 --- !u!1 &7618407174205268347
 GameObject:
