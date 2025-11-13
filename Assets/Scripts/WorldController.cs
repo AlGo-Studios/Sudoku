@@ -36,16 +36,6 @@ public class WorldController : MonoBehaviour
 
     ThemeSet theme;
 
-    private readonly string[] difficultyNames =
-    {
-        "VERY EASY", // A
-        "EASY",     // B
-        "MIDDLE",      // C
-        "DIFFICULT",       // D
-        "VERY DIFFICULT",   // E
-        "EXPERT"       // F
-    };
-
     // WorldController.cs içinde
     void Awake()
     {
@@ -133,9 +123,7 @@ public class WorldController : MonoBehaviour
             planetAssigner.Rebuild();
         }
 
-        // ✨ Zorluk yazısını güncelle
-        if (difficultyText && worldIndex < difficultyNames.Length)
-            difficultyText.text = difficultyNames[worldIndex];
+        RefreshDifficultyLabel();
     }
 
     private void RefreshNodes(ThemeSet theme)
@@ -223,5 +211,25 @@ public class WorldController : MonoBehaviour
         PlayerPrefs.SetInt("Level", levelIndex);
         PlayerPrefs.Save();
         SceneManager.LoadScene("Gameplay"); // sahne adın
+    }
+
+    // Dosya içine ekle (ör. fields’ın altında):
+    private void OnEnable()
+    {
+        LocalizationManager.EnsureExists();
+        LocalizationManager.OnLanguageChanged += RefreshDifficultyLabel;
+    }
+
+    private void OnDisable()
+    {
+        LocalizationManager.OnLanguageChanged -= RefreshDifficultyLabel;
+    }
+
+    private void RefreshDifficultyLabel()
+    {
+        if (!difficultyText) return;
+        var lm = LocalizationManager.Instance;
+        if (lm == null) return;
+        difficultyText.text = lm.GetDifficultyName(worldIndex);
     }
 }

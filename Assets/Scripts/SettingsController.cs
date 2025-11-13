@@ -34,6 +34,21 @@ public class SettingsController : MonoBehaviour
     [SerializeField] private Button privacyBackButton;
     [SerializeField] private Button infoBackButton;
 
+    [Header("Selected Language Row (Open Dropdown)")]
+    [SerializeField] private UnityEngine.UI.Image selectedFlag;   // SelectedLanguage/SelectedFlag
+    [SerializeField] private LocalizedText selectedText;          // SelectedLanguage/SelectedText
+
+    [Header("Selected Language (Closed Button)")]
+    [SerializeField] private UnityEngine.UI.Image closedSelectedFlag;   // Language/LanguageButton/ClosedSelectedFlag
+    [SerializeField] private LocalizedText closedSelectedText;
+
+    [Header("Language Flags")]
+    [SerializeField] private Sprite flagTR;
+    [SerializeField] private Sprite flagEN;
+    [SerializeField] private Sprite flagDE;
+    [SerializeField] private Sprite flagFR;
+
+
     private Image soundImg;
     private Image musicImg;
     private bool soundOn;
@@ -82,6 +97,12 @@ public class SettingsController : MonoBehaviour
 
     }
 
+    private void OnEnable()
+    {
+        string code = PlayerPrefs.GetString("settings_language", "en"); // istersen "tr" yap
+        ApplySelectedLanguageUI(code);
+    }
+
     private void ShowOnly(GameObject target)
     {
         foreach (var p in local) if (p) p.SetActive(p == target);
@@ -119,9 +140,19 @@ public class SettingsController : MonoBehaviour
 
     public void SelectLanguage(string code)
     {
+        // 1) Kaydet
         PlayerPrefs.SetString("settings_language", code);
+        PlayerPrefs.Save();
+
+        // 2) Localization sistemine bildir
+        LocalizationManager.EnsureExists();
+        LocalizationManager.Instance.SetLanguage(code);
+
+        // 3) Üstteki seçili dil satırını da güncelle
+        ApplySelectedLanguageUI(code);
+
+        // 4) Dropdown'ı kapa
         CloseAllDropdowns();
-        // Localization hazır olunca UI refresh burada yapılır.
     }
 
     private void ToggleSound()
@@ -154,5 +185,42 @@ public class SettingsController : MonoBehaviour
         if (!musicImg) return;
         if (onSprite && offSprite) musicImg.sprite = musicOn ? onSprite : offSprite;
         else musicImg.color = musicOn ? Color.white : new Color(1, 1, 1, 0.6f);
+    }
+
+    private void ApplySelectedLanguageUI(string code)
+    {
+        // --- 1) Hangi sprite? ---
+        Sprite flagSprite = null;
+        switch (code)
+        {
+            case "tr": flagSprite = flagTR; break;
+            case "en": flagSprite = flagEN; break;
+            case "de": flagSprite = flagDE; break;
+            case "fr": flagSprite = flagFR; break;
+        }
+
+        // --- 2) Hangi language key? ---
+        string langKey = "english";
+        switch (code)
+        {
+            case "tr": langKey = "turkish"; break;
+            case "en": langKey = "english"; break;
+            case "de": langKey = "german"; break;
+            case "fr": langKey = "french"; break;
+        }
+
+        // --- 3) Açık dropdown içindeki satır (SelectedLanguage) ---
+        if (selectedFlag != null && flagSprite != null)
+            selectedFlag.sprite = flagSprite;
+
+        if (selectedText != null)
+            selectedText.SetKey(langKey);
+
+        // --- 4) Kapalı buton içindeki satır (LanguageButton/Closed...) ---
+        if (closedSelectedFlag != null && flagSprite != null)
+            closedSelectedFlag.sprite = flagSprite;
+
+        if (closedSelectedText != null)
+            closedSelectedText.SetKey(langKey);
     }
 }
