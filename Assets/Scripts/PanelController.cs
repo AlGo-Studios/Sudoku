@@ -35,6 +35,9 @@ public class PanelController : MonoBehaviour
     [Header("Win Coins UI")]
     [SerializeField] private TMP_Text winCoinsLabel;
 
+    [Header("Extra Star Ad Button")]
+    [SerializeField] private Button btnWatchAdForStar;
+
     // === Durum ===
     public static PanelController Instance { get; private set; }
     private bool anyPanelOpen = false;
@@ -58,6 +61,8 @@ public class PanelController : MonoBehaviour
             panelCanvas.overrideSorting = true;
             panelCanvas.sortingOrder = sortingOrder;
         }
+
+        if (btnWatchAdForStar) btnWatchAdForStar.onClick.AddListener(OnWatchAdForStarClicked);
 
         CloseAll();
         SetDim(false);
@@ -175,6 +180,21 @@ public class PanelController : MonoBehaviour
         {
             OpenCoinsShop_FromExtraStar();
         }
+    }
+
+    private void OnWatchAdForStarClicked()
+    {
+        if (AdsManager.Instance == null) return;
+
+        AdsManager.Instance.ShowRewardedExtraStar(() =>
+        {
+            // Reklam izlendi, yıldız kazan
+            if (gameManager != null)
+            {
+                gameManager.BuyExtraStar(0); // 0 coin ile (bedava)
+            }
+            ResumeGame();
+        });
     }
 
     public void OpenCoinsShop()

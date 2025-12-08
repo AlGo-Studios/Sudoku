@@ -35,9 +35,11 @@ public class MainMenuManager : MonoBehaviour
         if (btnSettings) btnSettings.onClick.AddListener(() => ShowOnly(settingsPanel));
         if (btnMarket) btnMarket.onClick.AddListener(() => ShowOnly(marketPanel));
 
-        if (btnAchievements) btnAchievements.interactable = false;
-        if (btnLeaderboard) btnLeaderboard.interactable = false;
-        if (btnADS) btnADS.interactable = false;
+        if (btnAchievements) btnAchievements.onClick.AddListener(() => PlayGamesManager.Instance?.ShowAchievements());
+        if (btnLeaderboard) btnLeaderboard.onClick.AddListener(() => PlayGamesManager.Instance?.ShowLeaderboard());
+
+        // Banner reklamı göster
+        AdsManager.Instance?.ShowBanner(true);
     }
 
     private void ShowOnly(GameObject target)

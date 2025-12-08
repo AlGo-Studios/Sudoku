@@ -81,8 +81,6 @@ public class SettingsController : MonoBehaviour
         if (privacyBackButton) privacyBackButton.onClick.AddListener(() => ShowOnly(settingsLanding));
         if (infoBackButton) infoBackButton.onClick.AddListener(() => ShowOnly(settingsLanding));
 
-        if (playGamesRowButton) playGamesRowButton.interactable = false;
-
         soundOn = PlayerPrefs.GetInt(KEY_SOUND, 1) == 1;
         musicOn = PlayerPrefs.GetInt(KEY_MUSIC, 1) == 1;
 

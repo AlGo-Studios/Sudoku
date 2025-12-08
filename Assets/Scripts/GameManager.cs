@@ -88,6 +88,9 @@ public class GameManager : MonoBehaviour
         if (digitHighlightEnabled) ClearDigitHighlights();
 
         UpdateNoteButtonVisual(pencilMode);
+
+        // Banner reklamı göster
+        AdsManager.Instance?.ShowBanner(false);
     }
 
     private void Update()
@@ -535,6 +538,25 @@ public class GameManager : MonoBehaviour
 
         // --- Win panelini yıldız + kazanılan coin ile aç ---
         PanelController.Instance?.OpenWinWithStars(starsEarned, rewardDelta);
+
+        // Play Games - Skor ve başarıları gönder
+        if (PlayGamesManager.Instance != null)
+        {
+            // Leaderboard'a toplam yıldızı gönder
+            PlayGamesManager.Instance.SendTotalStarsToLeaderboard();
+
+            // İlk bölüm başarısı
+            if (levelIndex == 1)
+            {
+                PlayGamesManager.Instance.CheckFirstLevelAchievement();
+            }
+
+            // Yıldız başarılarını kontrol et
+            PlayGamesManager.Instance.CheckStarAchievements();
+        }
+
+        // Interstitial reklam (her 3 levelde bir)
+        AdsManager.Instance?.OnLevelComplete();
     }
 
 
